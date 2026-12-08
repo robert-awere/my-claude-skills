@@ -12,10 +12,13 @@ A growing collection of reusable AI agent workflows by **RobClawX**. Each skill 
 
 | Skill | Category | What it does |
 | --- | --- | --- |
-| [weekly-x-posts](skills/weekly-x-posts/SKILL.md) | Content & editorial | Turns seven days of real activity into up to 10 evidence-based X drafts, each with a 280-character limit, natural keywords, 2–3 hashtags and optional purposeful CTAs. |
+| [weekly-x-posts](skills/weekly-x-posts/) | Content & editorial | Turns seven days of real activity into up to 10 evidence-based X drafts, each with a 280-character limit, natural keywords, 2–3 hashtags and optional purposeful CTAs. |
 | [yt-dlp-downloader](skills/yt-dlp-downloader/) | Media & utilities | Downloads video, MP3 audio and subtitles from supported yt-dlp sites. Includes quality caps, resume and browser-cookie retry on 403. |
 
 ## Quick start
+
+**New to AI skills?** Read the [Weekly X Posts installation and user guide](skills/weekly-x-posts/README.md) for step-by-step setup on any text-capable AI assistant, including a no-code copy-and-paste method and a weekly context template.
+
 
 Clone the repository and install only the skill you need:
 
@@ -61,6 +64,8 @@ The skill requires access to relevant context; it cannot recover conversations o
 
 ## Use with other agents
 
+The [complete cross-platform guide](skills/weekly-x-posts/README.md) covers ordinary chats, persistent projects and native skill installations, plus Windows and macOS/Linux commands, usage examples and troubleshooting.
+
 | Platform | Setup |
 | --- | --- |
 | Claude Code | Install the skill folder as shown above. |
@@ -77,6 +82,7 @@ my-claude-skills/
 │   └── banner.png
 ├── skills/
 │   ├── weekly-x-posts/
+│   │   ├── README.md
 │   │   └── SKILL.md
 │   └── yt-dlp-downloader/
 ├── LICENSE
