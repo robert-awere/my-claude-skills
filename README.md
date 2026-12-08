@@ -14,6 +14,8 @@ A growing collection of reusable AI agent workflows by **RobClawX**. Each skill 
 | --- | --- | --- |
 | [weekly-x-posts](skills/weekly-x-posts/) | Content & editorial | Turns seven days of real activity into up to 10 evidence-based X drafts, each with a 280-character limit, natural keywords, 2–3 hashtags and optional purposeful CTAs. |
 | [yt-dlp-downloader](skills/yt-dlp-downloader/) | Media & utilities | Downloads video, MP3 audio and subtitles from supported yt-dlp sites. Includes quality caps, resume and browser-cookie retry on 403. |
+| [claude-obsidian-second-brain](skills/claude-obsidian-second-brain/) | Knowledge & notes | Claude Code-specific skill for building a persistent, cited Obsidian wiki with immutable sources, read-only personal notes and structural health checks. |
+| [hermes-obsidian-second-brain](skills/hermes-obsidian-second-brain/) | Knowledge & notes | Hermes Agent-specific counterpart with shared-vault configuration, optional official integrations and gateway-managed daily and weekly routines. |
 
 ## Quick start
 
@@ -37,6 +39,44 @@ Start Claude Code (or restart an existing session if needed) and enter:
 For the media skill, copy `my-claude-skills/skills/yt-dlp-downloader` instead and follow its own instructions and dependency requirements.
 
 For a project-only installation, copy the chosen folder into `.claude/skills/` in your project. On Windows PowerShell, use `New-Item -ItemType Directory -Force "$HOME/.claude/skills"` and `Copy-Item -Recurse my-claude-skills/skills/weekly-x-posts "$HOME/.claude/skills/"`.
+
+## Obsidian second brain: Claude and Hermes variants
+
+These are deliberately separate skills with matching vault conventions but different platform instructions. Install only the variant for your agent.
+
+| | Claude Code | Hermes Agent |
+| --- | --- | --- |
+| Skill folder | `skills/claude-obsidian-second-brain/` | `skills/hermes-obsidian-second-brain/` |
+| Slash command | `/claude-obsidian-second-brain` | `/hermes-obsidian-second-brain` |
+| Install root | `~/.claude/skills/` or project `.claude/skills/` | `~/.hermes/skills/` |
+| Platform guidance | Claude filesystem/shell tools and project `CLAUDE.md` | Optional Obsidian plugin and `llm-wiki`, shared vault paths, gateway routines |
+
+**Claude Code:**
+
+```bash
+cp -R my-claude-skills/skills/claude-obsidian-second-brain ~/.claude/skills/
+```
+
+Run `/reload-skills` if necessary, then use `/claude-obsidian-second-brain`.
+
+**Hermes Agent:**
+
+```bash
+cp -R my-claude-skills/skills/hermes-obsidian-second-brain ~/.hermes/skills/
+```
+
+Start a new session or use `/reset` if necessary. Verify with `hermes skills list`, then use `/hermes-obsidian-second-brain`.
+
+Both variants include vault templates, source-ingestion and cited-query workflows, a read-only health checker, and explicit safety boundaries. The Hermes variant additionally documents `WIKI_PATH`, `OBSIDIAN_VAULT_PATH`, environment passthrough, `hermes cron status` and gateway restarts.
+
+Build both installable `.skill` packages and run their tests from the repository root:
+
+```bash
+python3 scripts/package_second_brain_skills.py
+python3 -m unittest discover -s tests -p 'test_second_brain_*.py' -v
+```
+
+The packages are written to `dist/`. The health checker and packaging tools require Python 3.10 or later and no third-party packages.
 
 ## Featured skill: weekly-x-posts · V3.0
 
@@ -84,7 +124,13 @@ my-claude-skills/
 │   ├── weekly-x-posts/
 │   │   ├── README.md
 │   │   └── SKILL.md
-│   └── yt-dlp-downloader/
+│   ├── yt-dlp-downloader/
+│   ├── claude-obsidian-second-brain/
+│   └── hermes-obsidian-second-brain/
+├── scripts/
+│   └── package_second_brain_skills.py
+├── tests/
+│   └── test_second_brain_wiki_lint.py
 ├── LICENSE
 └── README.md
 ```
