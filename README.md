@@ -12,7 +12,7 @@ A growing collection of reusable AI agent workflows by **RobClawX**. Each skill 
 
 | Skill | Category | What it does |
 | --- | --- | --- |
-| [reverse-engineer-url](skills/reverse-engineer-url/) | Research & creative intelligence | Reverse engineers social posts, videos, websites, apps and more using evidence-led QUICK, DEEP and REBUILD modes; includes original reconstruction blueprints. |
+| [reverse-engineer-url](skills/reverse-engineer-url/) | Research & creative intelligence | Shows how social posts, videos, websites and apps work; includes three analysis modes, optional media tools, and plans for original versions. |
 | [weekly-x-posts](skills/weekly-x-posts/) | Content & editorial | Turns seven days of real activity into up to 10 evidence-based X drafts, each with a 280-character limit, natural keywords, 2–3 hashtags and optional purposeful CTAs. |
 | [yt-dlp-downloader](skills/yt-dlp-downloader/) | Media & utilities | Downloads video, MP3 audio and subtitles from supported yt-dlp sites. Includes quality caps, resume and browser-cookie retry on 403. |
 | [claude-obsidian-second-brain](skills/claude-obsidian-second-brain/) | Knowledge & notes | Claude Code-specific skill for building a persistent, cited Obsidian wiki with immutable sources, read-only personal notes and structural health checks. |
@@ -41,7 +41,7 @@ For the media skill, copy `my-claude-skills/skills/yt-dlp-downloader` instead an
 
 For a project-only installation, copy the chosen folder into `.claude/skills/` in your project. On Windows PowerShell, use `New-Item -ItemType Directory -Force "$HOME/.claude/skills"` and `Copy-Item -Recurse my-claude-skills/skills/weekly-x-posts "$HOME/.claude/skills/"`.
 
-## Reverse engineer any supported URL · v1.0
+## Reverse engineer any supported URL · v1.1
 
 Analyse how public or authorised content is constructed, why its mechanics may work, and how to create an original equivalent. Supports social video, images, carousels, text, articles, podcasts, ads, websites and web apps, subject to available tools.
 
@@ -55,7 +55,9 @@ cp -R my-claude-skills/skills/reverse-engineer-url ~/.claude/skills/
 | DEEP (default) | /reverse-engineer-url URL |
 | REBUILD | /reverse-engineer-url URL --rebuild |
 
-See the [installation and user guide](skills/reverse-engineer-url/README.md) for Hermes, ChatGPT, Kimi and other agents. The skill is provider-optional; actual access and audiovisual analysis depend on authorised tools. Instagram proof of concept verified; wider platform coverage is not yet independently tested.
+See the [simple installation and user guide](skills/reverse-engineer-url/README.md) for Claude Code, Hermes, ChatGPT, Kimi and other agents. V1.1 adds an optional Python helper that prepares actual local video/audio evidence, handles mixed-media carousels, checks sound, supports speech recognition and records results. It does not download URLs by itself. The agent still needs approved tools to retrieve links and inspect evidence.
+
+**Tested:** 17 automated local checks passed, and the new helper processed a previously downloaded Instagram Reel. Other live platforms still need testing. See the [validation report](skills/reverse-engineer-url/VALIDATION.md) and [change history](skills/reverse-engineer-url/CHANGELOG.md). All new skill notes and instructions use ELI15 (plain English).
 
 ## Obsidian second brain: Claude and Hermes variants
 
@@ -144,7 +146,12 @@ my-claude-skills/
 │   ├── reverse-engineer-url/
 │   │   ├── README.md
 │   │   ├── SKILL.md
-│   │   └── VALIDATION.md
+│   │   ├── VALIDATION.md
+│   │   ├── CHANGELOG.md
+│   │   └── scripts/
+│   │       ├── engine.py
+│   │       ├── platforms.json
+│   │       └── test_engine.py
 │   ├── yt-dlp-downloader/
 │   ├── claude-obsidian-second-brain/
 │   └── hermes-obsidian-second-brain/

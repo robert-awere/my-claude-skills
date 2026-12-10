@@ -1,81 +1,231 @@
-# reverse-engineer-url · v1.0.0
+# reverse-engineer-url — V1.1.0
 
-**One URL. Understand how it works. Create something original.**
+**Give an AI a link. Learn how it works. Plan something original.**
 
-A portable agent skill for reverse engineering the observable creative, editorial and functional mechanics of online content. It is an instruction layer, not a standalone scraper or a paid service.
+## What does it do?
 
-## Install
+Imagine seeing a brilliant Reel, an interesting app or a clever article. Instead of asking AI to summarise it, ask it to work out how it was created and what makes it useful.
 
-### Claude Code (macOS/Linux)
-Clone the repository if you have not already done so:
+The skill has two parts. The Markdown instructions guide the AI. An optional Python tool handles the boring technical work: measuring videos, collecting frames (still pictures), checking sound, preparing transcripts and keeping a record of the evidence. The AI still has to read and analyse that evidence.
+
+## Step 1 — Install or update
+
+If you already installed V1.0, update your copy of the repository instead of cloning it again:
+
+~~~bash
+cd my-claude-skills
+git pull --ff-only
+~~~
+
+If you are new, clone it:
 
 ~~~bash
 git clone https://github.com/robert-awere/my-claude-skills.git
-mkdir -p ~/.claude/skills
-cp -R my-claude-skills/skills/reverse-engineer-url ~/.claude/skills/
+cd my-claude-skills
 ~~~
 
-If already cloned, run git pull in the repository first. For project-only use copy the folder to .claude/skills/ instead. Start a new session if needed and invoke the skill. On Windows PowerShell, create the destination with New-Item -ItemType Directory -Force "$HOME/.claude/skills" and use Copy-Item -Recurse my-claude-skills/skills/reverse-engineer-url "$HOME/.claude/skills/".
+Run the next commands from the repository folder.
 
-### Hermes Agent
-For an installation that uses the standard Hermes skills directory:
+### Claude Code — Mac or Linux
+
+~~~bash
+mkdir -p ~/.claude/skills
+cp -R skills/reverse-engineer-url ~/.claude/skills/
+~~~
+
+This copies the whole skill, including the optional scripts. Restart the agent or reload its skills if needed. For a single project, use that project's .claude/skills/ folder instead.
+
+### Hermes — Mac, Linux or VPS
 
 ~~~bash
 mkdir -p ~/.hermes/skills
-cp -R my-claude-skills/skills/reverse-engineer-url ~/.hermes/skills/
+cp -R skills/reverse-engineer-url ~/.hermes/skills/
 ~~~
 
-Use your installed version's skill discovery/import workflow; restart or reload if needed. If using a custom Hermes profile, install into that profile's configured skills directory. Check skill availability with the agent's skill list. Slash-command support depends on version and configuration.
+If you use a custom Hermes profile, use its configured skills folder instead. Refresh or restart the agent and check its skill list. Use the slash command only if your version supports it.
 
-### ChatGPT, Claude chat, Kimi or any text-capable agent
-Open [SKILL.md](SKILL.md), copy all instructions into a persistent project or a chat, then enter your URL and mode. Where the platform supports custom skills, import the file or folder according to its installation method. If slash commands are not recognised, type "Follow the reverse-engineer-url skill above in deep mode for this URL: ...".
+### Windows PowerShell (Claude Code)
 
-The file cannot grant tools, permissions, network access or persistent memory to an agent. If it has no external content access, supply an authorised export or use a tool-capable host.
+~~~powershell
+New-Item -ItemType Directory -Force "$HOME/.claude/skills"
+Copy-Item -Recurse -Force skills/reverse-engineer-url "$HOME/.claude/skills/"
+~~~
 
-## Use
+### ChatGPT, Kimi, Claude chat or another AI
 
-| Mode | Example | Output |
+Open [SKILL.md](SKILL.md) and copy its contents into a project or a reusable prompt. If the app supports custom skill folders, import the whole folder.
+
+No coding is required to use the instructions. The AI uses its available web, vision and media tools. If it cannot run the optional helper, it must use another approved tool or clearly tell you what it could not inspect.
+
+## Step 2 — Use the skill
+
+| Mode | Type this | What you get |
 | --- | --- | --- |
-| QUICK | /reverse-engineer-url URL --quick | Compact concept and techniques |
-| DEEP (default) | /reverse-engineer-url URL | Evidence-based detailed teardown |
-| REBUILD | /reverse-engineer-url URL --rebuild | Detailed teardown plus original production or functional blueprint and prompts |
+| QUICK | /reverse-engineer-url URL --quick | Short explanation and useful techniques. |
+| DEEP | /reverse-engineer-url URL | Detailed investigation. This is the default. |
+| REBUILD | /reverse-engineer-url URL --rebuild | Full investigation plus a plan and prompts for an original version. |
 
-For multiple URLs, paste them on separate lines after the command. Add a focus such as "compare editing rhythm", "analyse mobile UX", "focus on the sales message", or "budget: no paid tools". The skill accepts natural language mode selection; it does not require a graphical toggle.
+Replace URL with the real link. You can paste several links, one per line. You can also say "Use deep mode" if the agent does not recognise slash commands.
 
-Example batch prompt:
+Example:
+
 ~~~text
 /reverse-engineer-url --deep
 https://example.com/
 https://example.org/
-Compare the content structure and messaging. No paid calls.
+Compare the layout and writing style. No paid calls.
 ~~~
 
-Example production prompt:
+A video production example:
+
 ~~~text
-/reverse-engineer-url [public video URL] --rebuild
-Create a blueprint for an original 45-second educational faceless video.
-Do not reproduce the source script, characters, or brand. Do not build yet.
+/reverse-engineer-url [public video link] --rebuild
+Focus on the editing, opening hook and visual storytelling.
+Plan an original 45-second educational faceless video.
+Do not build or publish it.
 ~~~
 
-## Tool requirements
+You may add a budget such as "Use at most $2 of approved provider costs." The agent must check the price first. The $20 test budget from December 2026 does not carry forward to new runs.
 
-| Capability | Examples (optional) |
+## Step 3 — Optional technical helper
+
+Skip this step if your AI can already prepare media evidence with its own tools. Otherwise, install Python 3.10+ and FFmpeg/ffprobe using your system's trusted package manager. Ask your agent for the exact command for your OS if unsure. FFmpeg reads and processes media; ffprobe measures what's inside it.
+
+Open a terminal in the skill folder:
+
+~~~bash
+cd skills/reverse-engineer-url
+python3 scripts/engine.py doctor
+~~~
+
+This tells you whether the main tools are installed. It does not prove internet, browser or model access.
+
+For speech recognition, create a Python virtual environment (a separate place to install packages), then install Faster-Whisper:
+
+~~~bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install faster-whisper
+~~~
+
+On Windows, activate with .venv\Scripts\Activate.ps1 and use python instead of python3 if necessary. Only install software and download models with permission. The helper does not download a speech model unless you explicitly add --allow-model-download. Downloads and compute may have costs.
+
+### What the helper can do
+
+Run these commands from the skill folder. Use a new output folder for each run. Input files must already exist locally and be permitted for analysis. Do not feed untrusted playlists or network URLs to the helper.
+
+| Command | What it does |
 | --- | --- |
-| Page retrieval and rendering | Host browsing, authorised platform API, Firecrawl |
-| Public media reference retrieval | Authorised provider or platform export |
-| Media processing | FFmpeg, ffprobe, permitted cloud runtime |
-| Speech recognition | Faster-Whisper or another multilingual ASR |
-| Visual interpretation | Vision-capable agent or authorised media-analysis tool |
-| Optional retention | Agent memory, approved journal or local knowledge store |
+| doctor | Checks installed tools. |
+| route | Suggests platform-specific methods; no network request. |
+| budget | Checks known cost against a dollar cap. |
+| media | Measures audio/video and creates still images and audio evidence. |
+| carousel | Processes ordered local image and video slots. |
+| validate | Checks the structure of a generated evidence record. |
 
-For local media processing install FFmpeg/ffprobe using your system's trusted package manager; Faster-Whisper can be installed in a Python virtual environment with pip install faster-whisper. Models may require a download, disk space and runtime resources. Follow your environment's permissions; never paste credentials into chat. Paid tools require an approved budget. Existing tool access does not imply unlimited credits.
+Check a route:
 
-## Verification status
+~~~bash
+python3 scripts/engine.py route "https://www.instagram.com/reel/EXAMPLE/"
+~~~
 
-A 10 December 2026 proof of concept verified Instagram metadata retrieval for ten URLs and full audiovisual processing of one 35-second public Reel: actual MP4 and streams, frame sampling and visual inspection, candidate scene changes, extracted audio and timestamped ASR. Some multilingual words were misrecognised. The remaining links, other platforms, native skill installation on each host and full batch processing have not been independently tested. See [validation scenarios](VALIDATION.md).
+This is just a route suggestion. The agent still has to get permission, check the network destination and retrieve the real media.
 
-## Troubleshooting
+Process a video (no speech model required):
 
-If a platform restricts access, use an authorised export or alternate source. If speech or frames cannot be inspected, the skill must label the result partial. If a signed media URL expires, request a fresh permitted reference. If a tool costs money, approve a capped budget or choose a free method. If the agent has no vision or ASR, use a capable agent or authorised supplied evidence. No skill can guarantee access to every URL.
+~~~bash
+python3 scripts/engine.py media input.mp4 --out evidence/video1 --frames 12
+~~~
 
-The skill analyses and plans. It does not publish, deploy, copy protected assets, or create a competing app unless separately asked. Review the report and use the proposed techniques to make original work.
+The output folder contains manifest.json, frame images, and speech.wav if audio exists. Use a vision-capable AI to look at the actual images; the script cannot interpret them. It checks sound levels and possible scene changes. It does not detect every edit.
+
+Generate timestamped speech using the locally installed Base model:
+
+~~~bash
+python3 scripts/engine.py media input.mp4 --out evidence/video2 --asr
+~~~
+
+If the model is not cached, and you approve downloading it, add --allow-model-download. The transcript stays in the output folder. Do not publish it. AI speech recognition can be wrong, especially if people switch languages. Check the original audio and written captions.
+
+For a Spanish passage starting at 28 seconds:
+
+~~~bash
+python3 scripts/engine.py media input.mp4 --out evidence/spanish --asr --start 28 --duration 7 --language es
+~~~
+
+For a longer podcast, process windows up to 600 seconds (10 minutes). Only claim the time ranges you actually processed. The file limit is 200 MiB. Do not claim automatic speaker identification or music recognition.
+
+### Process a carousel
+
+Save a file named slides.json. Keep the order and record missing slides. Example:
+
+~~~json
+[
+  {"kind":"image","file":"slide1.jpg"},
+  {"kind":"missing"},
+  {"kind":"video","file":"slide3.mp4"}
+]
+~~~
+
+Then run:
+
+~~~bash
+python3 scripts/engine.py carousel slides.json --out evidence/carousel --frames 3
+~~~
+
+The tool keeps the missing second slide in place. It saves images and separate video evidence folders. Add --asr if speech is needed and the model is available. The final visual review is still the AI's job.
+
+### Reuse evidence
+
+Run the exact same media command with the same file, output folder and options, adding --reuse. The helper checks file fingerprints and the recorded output files before returning the existing result. If anything changes, choose a new output folder. This is not a shared online cache and does not check whether an online source is still current.
+
+~~~bash
+python3 scripts/engine.py media input.mp4 --out evidence/video1 --frames 12 --reuse
+python3 scripts/engine.py validate evidence/video1/manifest.json
+~~~
+
+### Check a budget
+
+~~~bash
+python3 scripts/engine.py budget --cap 2000 --spent 300 --next 50
+~~~
+
+Amounts are USD cents. This asks whether $0.50 fits in a $20 budget after $3 has already been spent. Leave --next out if the price is unknown; the result will say it is not allowed. The helper does not connect to billing or turn off paid tools. The agent must track actual prices and credits itself.
+
+## Step 4 — Read the results
+
+A manifest is a simple receipt of what was processed. It records file fingerprints, frames, times, sound measurements and limitations. A complete manifest means the preparation succeeded, not that the AI has watched the video. Review the report for:
+
+- Confirmed facts (what was actually seen or measured).
+- Interpretations (what the AI thinks it means).
+- Unknowns (what it could not check).
+
+The report should mark COMPLETE, PARTIAL or BLOCKED and explain why. If the agent cannot get a video, it must not pretend it watched it.
+
+## Step 5 — Run the regression tests (optional)
+
+From the skill folder:
+
+~~~bash
+python3 -m unittest discover -s scripts -p 'test_engine.py' -v
+~~~
+
+These are repeatable checks using small generated files. They need no network, paid provider or speech model. If FFmpeg is missing, media tests are skipped, not passed. See [VALIDATION.md](VALIDATION.md) for the results and limits of live tests.
+
+## When things go wrong
+
+| Problem | What to do |
+| --- | --- |
+| Link cannot be opened | Use a permitted export or another authorised source. Do not bypass restrictions. |
+| A video URL is returned but not downloaded | Treat it as a lead, not a completed video analysis. |
+| No audio or silent track | Report the difference; don't invent a transcript. |
+| Speech is wrong | Try a larger multilingual model, a smaller language-specific window and compare visible text. |
+| Mobile page cannot be rendered | Report desktop observations separately. CSS alone does not prove mobile behaviour. |
+| Provider wants credits | Check cost and approval before calling it. |
+| No browser or vision | Use an authorised alternative or return a clearly marked partial report. |
+
+Keep outputs in an approved temporary folder. Remove them when no longer needed. Never commit credentials, signed media links, downloaded copyrighted media or generated third-party transcripts to GitHub.
+
+**Important:** this skill is not a universal downloader. Some platforms block access. Read the [platform registry](scripts/platforms.json) and [validation report](VALIDATION.md) to understand which routes have actually worked.
+
+[Change history](CHANGELOG.md) · [Agent instructions](SKILL.md)

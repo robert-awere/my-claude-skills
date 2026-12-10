@@ -1,0 +1,181 @@
+{
+  "version": "1.1.0",
+  "note": "These are routes to try, not promises of access. Use only approved tools. The helper does not fetch links.",
+  "platforms": [
+    {
+      "name": "Instagram",
+      "domains": [
+        "instagram.com"
+      ],
+      "tested": "Verified metadata, two Reels and five video carousel slots in cycle 2. Multilingual errors remain.",
+      "routes": [
+        "Public page or approved platform API",
+        "Firecrawl/Alexandria content details if approved",
+        "Authorised media reference in a network-enabled runtime",
+        "Local media helper and actual visual review"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "domains": [
+        "youtube.com",
+        "youtu.be"
+      ],
+      "tested": "Identification only; fresh video processing not verified.",
+      "routes": [
+        "Public page and available captions",
+        "Approved video/transcript connector",
+        "Authorised media export where permitted"
+      ]
+    },
+    {
+      "name": "TikTok",
+      "domains": [
+        "tiktok.com"
+      ],
+      "tested": "Not yet tested.",
+      "routes": [
+        "Public page",
+        "Approved platform API or data provider",
+        "Authorised media export"
+      ]
+    },
+    {
+      "name": "Reddit",
+      "domains": [
+        "reddit.com",
+        "redd.it"
+      ],
+      "tested": "Text analysis verified in cycle 1; galleries untested.",
+      "routes": [
+        "Public page or approved API",
+        "Approved structured data provider",
+        "Authorised gallery or video export"
+      ]
+    },
+    {
+      "name": "LinkedIn",
+      "domains": [
+        "linkedin.com"
+      ],
+      "tested": "Post identified; carousel retrieval unresolved.",
+      "routes": [
+        "Public post or approved API",
+        "Authorised document or slide export"
+      ]
+    },
+    {
+      "name": "Pinterest",
+      "domains": [
+        "pinterest.com",
+        "pin.it"
+      ],
+      "tested": "Not yet tested.",
+      "routes": [
+        "Public pin",
+        "Approved provider",
+        "Authorised original asset"
+      ]
+    },
+    {
+      "name": "Tumblr",
+      "domains": [
+        "tumblr.com"
+      ],
+      "tested": "Not yet tested.",
+      "routes": [
+        "Public post",
+        "Approved API",
+        "Authorised original asset"
+      ]
+    },
+    {
+      "name": "Snapchat",
+      "domains": [
+        "snapchat.com"
+      ],
+      "tested": "Not yet tested.",
+      "routes": [
+        "Public share page where accessible",
+        "Authorised export"
+      ]
+    },
+    {
+      "name": "Facebook",
+      "domains": [
+        "facebook.com",
+        "fb.watch"
+      ],
+      "tested": "Not yet tested.",
+      "routes": [
+        "Public post or approved API",
+        "Authorised export"
+      ]
+    },
+    {
+      "name": "X",
+      "domains": [
+        "x.com",
+        "twitter.com"
+      ],
+      "tested": "Not yet tested.",
+      "routes": [
+        "Public post or approved API",
+        "Authorised export"
+      ]
+    },
+    {
+      "name": "Wikipedia/Wikimedia",
+      "domains": [
+        "wikipedia.org",
+        "wikimedia.org"
+      ],
+      "tested": "Text and metadata verified; media requests returned HTTP 429.",
+      "routes": [
+        "Public article or Commons file page",
+        "Official permitted media source; stop on rate limit"
+      ]
+    },
+    {
+      "name": "Medium",
+      "domains": [
+        "medium.com"
+      ],
+      "tested": "Public article analysis verified in cycle 1.",
+      "routes": [
+        "Public article",
+        "Authorised export; stop at paywall"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "domains": [
+        "github.com",
+        "github.io"
+      ],
+      "tested": "Repository and one live desktop DOM/mobile screenshot verified.",
+      "routes": [
+        "Public repository or approved connector",
+        "Read-only browser and measured viewport screenshot"
+      ]
+    },
+    {
+      "name": "Podcast example",
+      "domains": [
+        "artofmanliness.com",
+        "art19.com"
+      ],
+      "tested": "Actual first five minutes transcribed; full episode and speaker identification untested.",
+      "routes": [
+        "Public episode page and published transcript",
+        "Official accessible audio reference",
+        "Local media helper; separate ads from editorial content"
+      ]
+    }
+  ],
+  "default": [
+    "Public page or authorised connector",
+    "Read-only browser for rendered UI",
+    "Authorised local export and suitable reader or media helper"
+  ]
+}
