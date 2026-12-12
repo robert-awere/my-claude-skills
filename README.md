@@ -47,15 +47,15 @@ For a project-only installation, copy the chosen folder into `.claude/skills/` i
 
 Use either skill on its own. If you are deciding whether to build a tool, start with research.
 
-1. [Validate Utility](skills/validate-utility/README.md) checks the evidence and recommends BUILD, TEST, HOLD or PASS.
+1. [Validate Utility](skills/validate-utility/README.md) first checks whether Google or a chatbot can complete the task. Only ideas that need a dedicated tool get full research.
 2. If you choose to proceed, give [Cinematic Website](skills/cinematic-website/README.md) the audience, inputs, expected result and one example you can check by hand.
 
 ```text
-/validate-utility Should I build a paint quantity calculator for UK renters? Use free sources only.
+/validate-utility Should I build a live microphone clipping detector for UK podcasters? Use free sources only.
 ```
 
 ```text
-/cinematic-website MINIMAL Build a paint calculator. For 30 m², two coats and 10 m² per litre, expect 6 litres. Reject zero coverage. Keep it local.
+/cinematic-website MINIMAL Build a live microphone clipping detector. Ask for microphone access on Start. Process audio locally and release the microphone on Stop.
 ```
 
 Both guides include installation steps, plain-chat instructions and checks for your first run.

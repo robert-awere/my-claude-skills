@@ -24,13 +24,23 @@ Copy-Item -Recurse "skills/validate-utility" "$HOME/.claude/skills/"
 
 For Hermes, replace `.claude` with `.hermes` in both lines. Start a fresh session. If the command is missing, check that `validate-utility/SKILL.md` sits directly inside your agent’s skills directory.
 
+## First check
+
+Can a simple Google search or an ordinary chatbot conversation finish the job? The skill checks both before spending research credits. A search result pointing to another tool counts as competition. A chatbot that explains how to measure something still leaves you to take the measurement.
+
+- **PASS** means skip the idea. Either route already delivers the result.
+- **HOLD** means a comparison is uncertain. The report tells you what to check.
+- **CONTINUE** means both routes leave a real task undone. Only then does market research begin.
+
+For a batch, each idea gets its own check. A promising ad rate cannot override the result.
+
 ## Try it
 
 ```text
-/validate-utility Compare a paint quantity calculator and a wallpaper roll calculator for UK renters. Use GBP and free public sources. Show the strongest reason against each idea and suggest one low-cost test.
+/validate-utility Compare a word counter for one sentence and a live browser microphone clipping detector for UK podcasters. Use GBP and free public sources. Show the strongest reason against each idea and suggest one low-cost test.
 ```
 
-Check the report for dated links, real user problems, competing tools, traffic assumptions and missing evidence. Live research needs web access. If browsing is unavailable, provide your sources and treat the result as provisional.
+For ideas that reach market research, check the report for dated links, real user problems, competing tools, traffic assumptions and missing evidence. Live research needs web access. If browsing is unavailable, provide your sources and treat the result as provisional.
 
 | Verdict | What to do next |
 | --- | --- |
