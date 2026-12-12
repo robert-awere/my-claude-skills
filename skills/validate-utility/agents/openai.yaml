@@ -1,0 +1,14 @@
+interface:
+  display_name: Validate Utility
+  short_description: Research demand, competition and ad revenue potential
+  default_prompt: Use $validate-utility to assess my micro-utility idea and recommend
+    whether to build it.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

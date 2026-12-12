@@ -12,6 +12,8 @@ A growing collection of reusable AI agent workflows by **RobClawX**. Each skill 
 
 | Skill | Category | What it does |
 | --- | --- | --- |
+| [validate-utility](skills/validate-utility/) | Market research | Checks user demand, competing tools and ad income before you invest time in a build. |
+| [cinematic-website](skills/cinematic-website/) | Web design & development | Builds and checks responsive tools, product pages and interactive stories in three design modes. |
 | [reverse-engineer-url](skills/reverse-engineer-url/) | Research & creative intelligence | Shows how social posts, videos, websites and apps work; includes three analysis modes, optional media tools, and plans for original versions. |
 | [weekly-x-posts](skills/weekly-x-posts/) | Content & editorial | Turns seven days of real activity into up to 10 evidence-based X drafts, each with a 280-character limit, natural keywords, 2–3 hashtags and optional purposeful CTAs. |
 | [yt-dlp-downloader](skills/yt-dlp-downloader/) | Media & utilities | Downloads video, MP3 audio and subtitles from supported yt-dlp sites. Includes quality caps, resume and browser-cookie retry on 403. |
@@ -40,6 +42,23 @@ Start Claude Code (or restart an existing session if needed) and enter:
 For the media skill, copy `my-claude-skills/skills/yt-dlp-downloader` instead and follow its own instructions and dependency requirements.
 
 For a project-only installation, copy the chosen folder into `.claude/skills/` in your project. On Windows PowerShell, use `New-Item -ItemType Directory -Force "$HOME/.claude/skills"` and `Copy-Item -Recurse my-claude-skills/skills/weekly-x-posts "$HOME/.claude/skills/"`.
+
+## From an idea to a working website
+
+Use either skill on its own. If you are deciding whether to build a tool, start with research.
+
+1. [Validate Utility](skills/validate-utility/README.md) checks the evidence and recommends BUILD, TEST, HOLD or PASS.
+2. If you choose to proceed, give [Cinematic Website](skills/cinematic-website/README.md) the audience, inputs, expected result and one example you can check by hand.
+
+```text
+/validate-utility Should I build a paint quantity calculator for UK renters? Use free sources only.
+```
+
+```text
+/cinematic-website MINIMAL Build a paint calculator. For 30 m², two coats and 10 m² per litre, expect 6 litres. Reject zero coverage. Keep it local.
+```
+
+Both guides include installation steps, plain-chat instructions and checks for your first run.
 
 ## Reverse engineer any supported URL · v1.1
 
@@ -140,6 +159,17 @@ my-claude-skills/
 ├── assets/
 │   └── banner.png
 ├── skills/
+│   ├── validate-utility/
+│   │   ├── README.md
+│   │   ├── SKILL.md
+│   │   ├── agents/
+│   │   ├── assets/
+│   │   └── scripts/economics.py
+│   ├── cinematic-website/
+│   │   ├── README.md
+│   │   ├── SKILL.md
+│   │   ├── agents/
+│   │   └── assets/
 │   ├── weekly-x-posts/
 │   │   ├── README.md
 │   │   └── SKILL.md

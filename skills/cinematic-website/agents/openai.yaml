@@ -1,0 +1,14 @@
+interface:
+  display_name: Cinematic Website
+  short_description: Design, build and test responsive websites in three modes
+  default_prompt: Use $cinematic-website to build and test an interactive 3D bookshelf
+    with keyboard navigation.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
