@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ambition"
+  short_description: "Find a better project goal and a fair way to test it"
+  default_prompt: "Use $ambition to propose one stronger outcome for my project and a way to test it before we build."

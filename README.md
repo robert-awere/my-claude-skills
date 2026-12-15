@@ -12,6 +12,7 @@ A growing collection of reusable AI agent workflows by **RobClawX**. Each skill 
 
 | Skill | Category | What it does |
 | --- | --- | --- |
+| [ambition](skills/ambition/) | Project planning & QA | Challenges a project brief, recommends one useful improvement and explains how to check it. |
 | [validate-utility](skills/validate-utility/) | Market research | Checks user demand, competing tools and ad income before you invest time in a build. |
 | [cinematic-website](skills/cinematic-website/) | Web design & development | Builds and checks responsive tools, product pages and interactive stories in three design modes. |
 | [reverse-engineer-url](skills/reverse-engineer-url/) | Research & creative intelligence | Shows how social posts, videos, websites and apps work; includes three analysis modes, optional media tools, and plans for original versions. |
@@ -42,6 +43,16 @@ Start Claude Code (or restart an existing session if needed) and enter:
 For the media skill, copy `my-claude-skills/skills/yt-dlp-downloader` instead and follow its own instructions and dependency requirements.
 
 For a project-only installation, copy the chosen folder into `.claude/skills/` in your project. On Windows PowerShell, use `New-Item -ItemType Directory -Force "$HOME/.claude/skills"` and `Copy-Item -Recurse my-claude-skills/skills/weekly-x-posts "$HOME/.claude/skills/"`.
+
+## Start with a stronger brief · Ambition v1.0.0
+
+Use [Ambition](skills/ambition/README.md) when you want to challenge a project idea before committing time or money. Choose LIGHT, PRO (default) or MOONSHOT. Add PREVIEW to stop after the recommendation.
+
+```text
+/ambition PRO PREVIEW Help remote workers choose what to do when a video call freezes. No accounts or paid services.
+```
+
+See the [setup guide and examples](skills/ambition/README.md) or [repeat the acceptance tests](skills/ambition/VALIDATION.md).
 
 ## From an idea to a working website
 
@@ -159,6 +170,11 @@ my-claude-skills/
 ├── assets/
 │   └── banner.png
 ├── skills/
+│   ├── ambition/
+│   │   ├── README.md
+│   │   ├── SKILL.md
+│   │   ├── VALIDATION.md
+│   │   └── agents/openai.yaml
 │   ├── validate-utility/
 │   │   ├── README.md
 │   │   ├── SKILL.md
