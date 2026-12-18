@@ -12,6 +12,7 @@ A growing collection of reusable AI agent workflows by **RobClawX**. Each skill 
 
 | Skill | Category | What it does |
 | --- | --- | --- |
+| [asset-first](skills/asset-first/) | Creative asset discovery | Consults a shared asset registry, benchmarks original design, checks reuse rights and records evidence before relevant builds. |
 | [ambition](skills/ambition/) | Project planning & QA | Challenges a project brief, recommends one useful improvement and explains how to check it. |
 | [validate-utility](skills/validate-utility/) | Market research | Checks user demand, competing tools and ad income before you invest time in a build. |
 | [cinematic-website](skills/cinematic-website/) | Web design & development | Builds and checks responsive tools, product pages and interactive stories in three design modes. |
@@ -53,6 +54,10 @@ Use [Ambition](skills/ambition/README.md) when you want to challenge a project i
 ```
 
 See the [setup guide and examples](skills/ambition/README.md) or [repeat the acceptance tests](skills/ambition/VALIDATION.md).
+
+## Asset First · v1.0.0
+
+The shared [asset registry](skills/asset-first/ASSETS.md) is the authoritative list of creative resources. [Asset First](skills/asset-first/SKILL.md) is integrated into the cinematic-website workflow. Install the skill or add its standing instruction to each agent's actual configuration for automatic discovery on other builds. No separate repository, database or API is required.
 
 ## From an idea to a working website
 
@@ -170,6 +175,9 @@ my-claude-skills/
 ├── assets/
 │   └── banner.png
 ├── skills/
+│   ├── asset-first/
+│   │   ├── SKILL.md
+│   │   └── ASSETS.md
 │   ├── ambition/
 │   │   ├── README.md
 │   │   ├── SKILL.md
