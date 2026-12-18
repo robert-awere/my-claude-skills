@@ -1,0 +1,4 @@
+interface:
+  display_name: "Magnum Opus"
+  short_description: "Create ambitious work and test what makes it stand out"
+  default_prompt: "Use $magnum-opus DELUSIONAL to design a three-minute lesson about scale with one unforgettable demonstration."

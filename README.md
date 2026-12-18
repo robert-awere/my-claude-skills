@@ -12,6 +12,7 @@ A growing collection of reusable AI agent workflows by **RobClawX**. Each skill 
 
 | Skill | Category | What it does |
 | --- | --- | --- |
+| [magnum-opus](skills/magnum-opus/) | Creative direction & testing | Creates, plans or critiques work across disciplines. Choose exceptional craft, a hard limit, a daring idea or a 25-year horizon. |
 | [asset-first](skills/asset-first/) | Creative asset discovery | Consults a shared asset registry, benchmarks original design, checks reuse rights and records evidence before relevant builds. |
 | [ambition](skills/ambition/) | Project planning & QA | Challenges a project brief, recommends one useful improvement and explains how to check it. |
 | [validate-utility](skills/validate-utility/) | Market research | Checks user demand, competing tools and ad income before you invest time in a build. |
@@ -44,6 +45,18 @@ Start Claude Code (or restart an existing session if needed) and enter:
 For the media skill, copy `my-claude-skills/skills/yt-dlp-downloader` instead and follow its own instructions and dependency requirements.
 
 For a project-only installation, copy the chosen folder into `.claude/skills/` in your project. On Windows PowerShell, use `New-Item -ItemType Directory -Force "$HOME/.claude/skills"` and `Copy-Item -Recurse my-claude-skills/skills/weekly-x-posts "$HOME/.claude/skills/"`.
+
+## Create with Magnum Opus
+
+```text
+/magnum-opus DELUSIONAL PREVIEW
+Design a museum exhibit that lets a visitor feel what one million means.
+You have 100 sheets of A4 paper, a pencil, scissors and a ruler. No screens.
+```
+
+Choose **MASTERPIECE**, **IMPOSSIBLE**, **DELUSIONAL** or **IMMORTAL**. Use **PREVIEW** for a proposal, **CRITIQUE** for a review or **EXECUTE** to make and check the work.
+
+[Examples and installation](docs/magnum-opus.md) · [Pre-mortem and repeatable tests](tests/magnum_opus/VALIDATION.md)
 
 ## Start with a stronger brief · Ambition v1.0.0
 
@@ -174,7 +187,12 @@ Support for automatic discovery, slash commands, memory and tools varies by plat
 my-claude-skills/
 ├── assets/
 │   └── banner.png
+├── docs/
+│   └── magnum-opus.md
 ├── skills/
+│   ├── magnum-opus/
+│   │   ├── SKILL.md
+│   │   └── agents/openai.yaml
 │   ├── asset-first/
 │   │   ├── SKILL.md
 │   │   └── ASSETS.md
@@ -212,6 +230,10 @@ my-claude-skills/
 ├── scripts/
 │   └── package_second_brain_skills.py
 ├── tests/
+│   ├── magnum_opus/
+│   │   ├── VALIDATION.md
+│   │   └── answers.json
+│   ├── test_magnum_opus.py
 │   └── test_second_brain_wiki_lint.py
 ├── LICENSE
 └── README.md
