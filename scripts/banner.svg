@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2172" height="724" viewBox="0 0 2172 724">
+  <rect width="2172" height="724" fill="#091624"/>
+  <rect x="36" y="35" width="2100" height="638" rx="30" fill="none" stroke="#46627d" stroke-width="3"/>
+  <rect x="60" y="83" width="14" height="540" rx="7" fill="#ff9d39"/>
+  <text x="122" y="134" font-family="DejaVu Sans Mono" font-weight="bold" font-size="33" fill="#ff9d39">ROBCLAWX   /   AGENT TOOLKIT</text>
+  <g font-family="DejaVu Sans" font-weight="bold" font-size="133" letter-spacing="-6" fill="#f8fafc">
+    <text x="116" y="314">My Claude</text>
+    <text x="116" y="468">Skills</text>
+  </g>
+  <text x="121" y="563" font-family="DejaVu Sans" font-size="43" letter-spacing="-1.6" fill="#aac3d9">Reusable workflows. Human control.</text>
+  <rect x="1055" y="69" width="1042" height="552" rx="24" fill="#101e2d"/>
+  <path d="M1055 133V93q0-24 24-24h994q24 0 24 24v40Z" fill="#23374d"/>
+  <rect x="1055" y="69" width="1042" height="552" rx="24" fill="none" stroke="#506b87" stroke-width="3"/>
+  <circle cx="1105" cy="102" r="13" fill="#ffb562"/>
+  <circle cx="1146" cy="102" r="13" fill="#99dce5"/>
+  <circle cx="1188" cy="102" r="13" fill="#84e0b2"/>
+  <g font-family="DejaVu Sans Mono" fill="#f5f8fc">
+    <text x="1259" y="112" font-size="31" letter-spacing="4" xml:space="preserve">$title  /  $count</text>
+    $rows
+  </g>
+</svg>

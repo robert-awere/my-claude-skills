@@ -1,6 +1,10 @@
+<!-- banner:start -->
+
 <p align="center">
-  <img src="assets/banner.png" alt="RobClawX — My Claude Skills. Ten skills with magnum-opus highlighted. Reusable workflows. Human control." width="100%">
+  <img src="assets/banner.png" alt="RobClawX — My Claude Skills. 10 skills. Latest addition — magnum-opus." width="100%">
 </p>
+
+<!-- banner:end -->
 
 # My Claude Skills
 
@@ -10,18 +14,22 @@ A growing collection of reusable AI agent workflows by **RobClawX**. Each skill 
 
 ## Skills catalogue
 
+<!-- catalogue:start -->
+
 | Skill | Category | What it does |
 | --- | --- | --- |
-| [magnum-opus](skills/magnum-opus/) | Creative direction & testing | Creates, plans or critiques work across disciplines. Choose exceptional craft, a hard limit, a daring idea or a 25-year horizon. |
+| [magnum-opus](skills/magnum-opus/) | Creative direction &amp; testing | Creates, plans or critiques work across disciplines. Choose exceptional craft, a hard limit, a daring idea or a 25-year horizon. |
 | [asset-first](skills/asset-first/) | Creative asset discovery | Consults a shared asset registry, benchmarks original design, checks reuse rights and records evidence before relevant builds. |
-| [ambition](skills/ambition/) | Project planning & QA | Challenges a project brief, recommends one useful improvement and explains how to check it. |
+| [ambition](skills/ambition/) | Project planning &amp; QA | Challenges a project brief, recommends one useful improvement and explains how to check it. |
+| [hermes-obsidian-second-brain](skills/hermes-obsidian-second-brain/) | Knowledge &amp; notes | Hermes Agent-specific counterpart with shared-vault configuration, optional official integrations and gateway-managed daily and weekly routines. |
+| [claude-obsidian-second-brain](skills/claude-obsidian-second-brain/) | Knowledge &amp; notes | Claude Code-specific skill for building a persistent, cited Obsidian wiki with immutable sources, read-only personal notes and structural health checks. |
+| [yt-dlp-downloader](skills/yt-dlp-downloader/) | Media &amp; utilities | Downloads video, MP3 audio and subtitles from supported yt-dlp sites. Includes quality caps, resume and browser-cookie retry on 403. |
+| [weekly-x-posts](skills/weekly-x-posts/) | Content &amp; editorial | Turns seven days of real activity into up to 10 evidence-based X drafts, each with a 280-character limit, natural keywords, 2–3 hashtags and optional purposeful CTAs. |
+| [reverse-engineer-url](skills/reverse-engineer-url/) | Research &amp; creative intelligence | Shows how social posts, videos, websites and apps work; includes three analysis modes, optional media tools, and plans for original versions. |
+| [cinematic-website](skills/cinematic-website/) | Web design &amp; development | Builds and checks responsive tools, product pages and interactive stories in three design modes. |
 | [validate-utility](skills/validate-utility/) | Market research | Checks user demand, competing tools and ad income before you invest time in a build. |
-| [cinematic-website](skills/cinematic-website/) | Web design & development | Builds and checks responsive tools, product pages and interactive stories in three design modes. |
-| [reverse-engineer-url](skills/reverse-engineer-url/) | Research & creative intelligence | Shows how social posts, videos, websites and apps work; includes three analysis modes, optional media tools, and plans for original versions. |
-| [weekly-x-posts](skills/weekly-x-posts/) | Content & editorial | Turns seven days of real activity into up to 10 evidence-based X drafts, each with a 280-character limit, natural keywords, 2–3 hashtags and optional purposeful CTAs. |
-| [yt-dlp-downloader](skills/yt-dlp-downloader/) | Media & utilities | Downloads video, MP3 audio and subtitles from supported yt-dlp sites. Includes quality caps, resume and browser-cookie retry on 403. |
-| [claude-obsidian-second-brain](skills/claude-obsidian-second-brain/) | Knowledge & notes | Claude Code-specific skill for building a persistent, cited Obsidian wiki with immutable sources, read-only personal notes and structural health checks. |
-| [hermes-obsidian-second-brain](skills/hermes-obsidian-second-brain/) | Knowledge & notes | Hermes Agent-specific counterpart with shared-vault configuration, optional official integrations and gateway-managed daily and weekly routines. |
+
+<!-- catalogue:end -->
 
 ## Quick start
 
@@ -183,63 +191,35 @@ Support for automatic discovery, slash commands, memory and tools varies by plat
 
 ## Repository structure
 
-```text
+<!-- layout:start -->
+
+~~~text
 my-claude-skills/
-├── assets/
-│   └── banner.png
+├── .github/workflows/skill-catalogue.yml
+├── assets/banner.png
 ├── docs/
-│   └── magnum-opus.md
 ├── skills/
-│   ├── magnum-opus/
-│   │   ├── SKILL.md
-│   │   └── agents/openai.yaml
-│   ├── asset-first/
-│   │   ├── SKILL.md
-│   │   └── ASSETS.md
 │   ├── ambition/
-│   │   ├── README.md
-│   │   ├── SKILL.md
-│   │   ├── VALIDATION.md
-│   │   └── agents/openai.yaml
-│   ├── validate-utility/
-│   │   ├── README.md
-│   │   ├── SKILL.md
-│   │   ├── agents/
-│   │   ├── assets/
-│   │   └── scripts/economics.py
+│   ├── asset-first/
 │   ├── cinematic-website/
-│   │   ├── README.md
-│   │   ├── SKILL.md
-│   │   ├── agents/
-│   │   └── assets/
-│   ├── weekly-x-posts/
-│   │   ├── README.md
-│   │   └── SKILL.md
-│   ├── reverse-engineer-url/
-│   │   ├── README.md
-│   │   ├── SKILL.md
-│   │   ├── VALIDATION.md
-│   │   ├── CHANGELOG.md
-│   │   └── scripts/
-│   │       ├── engine.py
-│   │       ├── platforms.json
-│   │       └── test_engine.py
-│   ├── yt-dlp-downloader/
 │   ├── claude-obsidian-second-brain/
-│   └── hermes-obsidian-second-brain/
+│   ├── hermes-obsidian-second-brain/
+│   ├── magnum-opus/
+│   ├── reverse-engineer-url/
+│   ├── validate-utility/
+│   ├── weekly-x-posts/
+│   └── yt-dlp-downloader/
 ├── scripts/
-│   └── package_second_brain_skills.py
 ├── tests/
-│   ├── magnum_opus/
-│   │   ├── VALIDATION.md
-│   │   └── answers.json
-│   ├── test_magnum_opus.py
-│   └── test_second_brain_wiki_lint.py
 ├── LICENSE
 └── README.md
-```
+~~~
+
+<!-- layout:end -->
 
 ## Contributing & responsible use
+
+Adding a skill under `skills/<name>/SKILL.md` automatically refreshes the catalogue and banner on `main`. See [how updates work](docs/catalogue.md).
 
 Suggestions and bug reports are welcome through [GitHub Issues](https://github.com/robert-awere/my-claude-skills/issues). Keep new skills focused, document dependencies, and avoid committing secrets or private user context. Review any external actions before executing them. Download media only when authorised to do so and use browser credentials with care.
 
