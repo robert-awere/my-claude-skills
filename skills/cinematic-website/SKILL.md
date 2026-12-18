@@ -21,6 +21,10 @@ Honor an explicit mode. Otherwise choose by the visitor's main job. Keep mode se
 
 For mixed briefs prioritize the main task. A calculator can have a cinematic background while its controls stay still and immediately usable.
 
+## Asset-first preflight
+
+Before implementation, when external assets or creative references could improve the project, follow [Asset First](https://github.com/robert-awere/my-claude-skills/blob/main/skills/asset-first/SKILL.md) and read the current [ASSETS.md](https://github.com/robert-awere/my-claude-skills/blob/main/skills/asset-first/ASSETS.md). Consult only relevant sources; consider Awwwards for creative benchmarks, not reusable artwork. Do not browse or add decorative assets for asset-free work. Record consultation, rights, and access failures in the existing delivery report. If the registry is unavailable, follow the skill's fallback and disclose the limitation.
+
 ## Build in order
 
 1. **Creative director and UX designer** — State the audience, intended feeling, primary action and observable success condition in one sentence. Map the shortest path and failure recovery. Preserve existing behavior and brand conventions.
