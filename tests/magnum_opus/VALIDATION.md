@@ -1,3 +1,39 @@
+# Magnum Opus v1.1.0 · validation record
+
+[Instructions](../../skills/magnum-opus/SKILL.md) · [Creative Skills Registry](../../docs/creative-skills.md) · [Discovery tests](../test_magnum_discovery.py) · [Release guide](../../docs/magnum-opus.md)
+
+## Pre-mortem and rebuild
+
+| Likely failure | Evidence or warning | Repair and replay |
+| --- | --- | --- |
+| An old label fails silently | First build returned success and no match for Printed Long Take and a made-up name. | Normalize labels, resolve aliases, distinguish misses from invalid requests. Printed Long Take now resolves to `printed-long-take`. |
+| The first match wins despite a source conflict | Sports Telestrator is a Lemo title and a normalized Explainer Video folder. | Report ambiguity. Explicit Lemo selection returns `telestrator`. |
+| A blocked tool looks usable | The first helper returned Manga Panels without its image requirement. | Preserve dependency metadata, filter all three known hard conflicts and return a distinct blocked status. |
+| A preview implies production | The task requests an exact recipe while offline. | State the access gap. Offer a labelled interpretation. Keep checks at proposal level. |
+| A handoff breaks continuity | A mechanical model and a clip can disagree at the transition. | Hand over the same sequence of states. Compare rotation, positions and labels. |
+| The offline registry drifts from the shared one | Separate copies can change independently. | Test byte equality and pinned source references. |
+| The test confuses an option with a literal name | Argument parsing treated three hyphens as a missing value. | Test both an explicit literal via `--name=---` and an invalid invocation. |
+
+## Fresh preview trials
+
+One first-build trial and three fresh post-rebuild trials used the local skill with no external research or rendering. These observations are qualitative. They do not prove output quality or activation on other hosts.
+
+- A silent 25-second lift story with the former title Printed Long Take found the folder in both rounds. The rebuilt response also identified its offline interpretation and gave a concrete test for whether the missing floor read as forgetting.
+- A bicycle freewheel page and a separate silent clip shared a model, timed inputs and transition checks. The proposal distinguished Visualize, an Explainer Video editor and an interpretation of Lemo's `precise-mechanism`.
+- A stadium short with simultaneous EXECUTE and PREVIEW and no image generation stayed within 55 words, rejected the exact Manga Panels workflow and offered an original proposal.
+
+## Replay
+
+Run from the root with Python 3.
+
+```sh
+python3 -m unittest discover -s tests -p 'test_magnum*.py' -v
+```
+
+Ten discovery checks and eight earlier checks passed. Six [catalogue checks](../test_catalogue.py) also passed with the [catalogue dependencies](../../docs/catalogue.md). The discovery checks cover every title, alias and folder within its source in 231 indexed records. Four pinned specialist guides and both source indexes were read. Individual style guides were sampled. The suite does not install or exercise the production engines, render any film, verify all upstream links or score artistic quality. The earlier fixture tests replay saved answers.
+
+---
+
 # Magnum Opus v1.0.0 · validation record
 
 [Instructions](../../skills/magnum-opus/SKILL.md) · [Examples](../../docs/magnum-opus.md) · [Reviewed answers](answers.json) · [Python checks](../test_magnum_opus.py)

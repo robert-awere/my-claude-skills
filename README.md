@@ -18,7 +18,7 @@ A growing collection of reusable AI agent workflows by **RobClawX**. Each skill 
 
 | Skill | Category | What it does |
 | --- | --- | --- |
-| [magnum-opus](skills/magnum-opus/) | Creative direction &amp; testing | Creates, plans or critiques work across disciplines. Choose exceptional craft, a hard limit, a daring idea or a 25-year horizon. |
+| [magnum-opus](skills/magnum-opus/) | Creative direction &amp; testing | Chooses a creative direction, compares editing styles and coordinates specialists. Includes an offline index of 231 styles. |
 | [asset-first](skills/asset-first/) | Creative asset discovery | Consults a shared asset registry, benchmarks original design, checks reuse rights and records evidence before relevant builds. |
 | [ambition](skills/ambition/) | Project planning &amp; QA | Challenges a project brief, recommends one useful improvement and explains how to check it. |
 | [hermes-obsidian-second-brain](skills/hermes-obsidian-second-brain/) | Knowledge &amp; notes | Hermes Agent-specific counterpart with shared-vault configuration, optional official integrations and gateway-managed daily and weekly routines. |
@@ -54,7 +54,7 @@ For the media skill, copy `my-claude-skills/skills/yt-dlp-downloader` instead an
 
 For a project-only installation, copy the chosen folder into `.claude/skills/` in your project. On Windows PowerShell, use `New-Item -ItemType Directory -Force "$HOME/.claude/skills"` and `Copy-Item -Recurse my-claude-skills/skills/weekly-x-posts "$HOME/.claude/skills/"`.
 
-## Create with Magnum Opus
+## Create with Magnum Opus · v1.1.0
 
 ```text
 /magnum-opus DELUSIONAL PREVIEW
@@ -63,6 +63,8 @@ You have 100 sheets of A4 paper, a pencil, scissors and a ruler. No screens.
 ```
 
 Choose **MASTERPIECE**, **IMPOSSIBLE**, **DELUSIONAL** or **IMMORTAL**. Use **PREVIEW** for a proposal, **CRITIQUE** for a review or **EXECUTE** to make and check the work.
+
+The [Creative Skills Registry](docs/creative-skills.md) helps any agent choose a lead and assign supporting roles. For film, the [offline index](skills/magnum-opus/references/styles.tsv) covers 99 Lemo-Opuscar and 132 Explainer Video entries. The production tools remain optional and separate.
 
 [Examples and installation](docs/magnum-opus.md) · [Pre-mortem and repeatable tests](tests/magnum_opus/VALIDATION.md)
 

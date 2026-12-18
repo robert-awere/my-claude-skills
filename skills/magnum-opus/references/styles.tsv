@@ -1,0 +1,232 @@
+source	category	slug	title	aliases	requires
+lemo-opuscar	Edit & Documentary	caption-news	Caption News	字幕新闻	check
+lemo-opuscar	Edit & Documentary	newsreel	1920s Newsreel	1920s 新闻影片	check
+lemo-opuscar	Edit & Documentary	countdown	Live Countdown Split-screen	实时倒计时分屏	check
+lemo-opuscar	Edit & Documentary	city-symphony	City Symphony	城市交响曲|Time-lapse Symphony|延时交响	check
+lemo-opuscar	Edit & Documentary	visual-investigation	Visual Investigation	视觉调查	check
+lemo-opuscar	Edit & Documentary	kino-montage	Constructivist Montage	构成主义蒙太奇	check
+lemo-opuscar	Edit & Documentary	telestrator	Sports Telestrator	体育战术板	check
+lemo-opuscar	Edit & Documentary	news-package	Broadcast News Package	电视新闻包装	check
+lemo-opuscar	Painting & Illustration	crayon-book	Crayon Picture Book	蜡笔儿童绘本	check
+lemo-opuscar	Painting & Illustration	watercolor	Watercolor Brush	水彩笔刷	check
+lemo-opuscar	Painting & Illustration	impasto	Impasto Oil Painting	油画厚涂	check
+lemo-opuscar	Painting & Illustration	urban-sketch	Urban Sketch · Pen & Wash	钢笔淡彩	check
+lemo-opuscar	Painting & Illustration	colored-pencil	Colored-Pencil Science Illustration	彩铅科普插画	check
+lemo-opuscar	Sketch & Board	one-line	One-line Drawing	一笔画	check
+lemo-opuscar	Sketch & Board	whiteboard	Whiteboard Explainer	白板讲解	check
+lemo-opuscar	Sketch & Board	chalkboard	Chalkboard	黑板粉笔	check
+lemo-opuscar	Sketch & Board	sketchnote	Sketchnote	视觉笔记	check
+lemo-opuscar	Sketch & Board	stick-explainer	Stick-figure Explainer	火柴人讲解	check
+lemo-opuscar	Sketch & Board	ipad-sketch	Tablet Sketch Explainer	平板速写讲解	check
+lemo-opuscar	Sketch & Board	marker-paper	Marker on Paper	马克笔白纸速写	check
+lemo-opuscar	Traditional Crafts	ink-wash	Chinese Ink Wash	中国水墨	check
+lemo-opuscar	Traditional Crafts	shadow-puppet	Shadow Puppetry	皮影戏	check
+lemo-opuscar	Traditional Crafts	ukiyoe	Ukiyo-e	浮世绘	check
+lemo-opuscar	Traditional Crafts	papercut-red	Red Paper-cut	红色窗花剪纸	check
+lemo-opuscar	Traditional Crafts	paper-lantern	Paper-cut Lightbox	纸雕灯影	check
+lemo-opuscar	Traditional Crafts	stained-glass	Stained Glass	彩色玻璃窗	check
+lemo-opuscar	Traditional Crafts	gilded-illumination	Gilded Illumination	金箔彩绘	check
+lemo-opuscar	Print & Printmaking	risograph	Risograph Print	孔版印刷|Risograph 孔版印刷	check
+lemo-opuscar	Print & Printmaking	halftone-dossier	Halftone Dossier	网点档案|复古半调案卷	check
+lemo-opuscar	Print & Printmaking	woodcut	Woodcut Print	木刻版画	check
+lemo-opuscar	Print & Printmaking	engraving	Copperplate Engraving	铜版画	check
+lemo-opuscar	Print & Printmaking	silkscreen-poster	Silkscreen Travel Poster	丝印旅行海报	check
+lemo-opuscar	Print & Printmaking	printed-long-take	Scratchboard Long Take	刮版画长镜头|Printed Long Take|印刷长镜头	check
+lemo-opuscar	Print & Printmaking	pop-art	Pop Art	波普艺术	check
+lemo-opuscar	Print & Printmaking	vintage-collage	Vintage Engraving Collage	复古版画拼贴	check
+lemo-opuscar	Graphic & Type	swiss-motion	Swiss Motion Graphics	瑞士动态排版	check
+lemo-opuscar	Graphic & Type	spy-titles	60s Spy Title Sequence	60s 间谍片头	check
+lemo-opuscar	Graphic & Type	art-deco	Art Deco	装饰艺术	check
+lemo-opuscar	Graphic & Type	pictogram-motion	Pictogram Motion	象形运动图形	check
+lemo-opuscar	Graphic & Type	bauhaus-shapes	Bauhaus Shapes	包豪斯几何	check
+lemo-opuscar	Graphic & Type	flat-space-explainer	Scale Zoom Explainer	扁平尺度漫游	check
+lemo-opuscar	Graphic & Type	text-flash-cuts	Text Flash Cuts	文字闪切	image-tool
+lemo-opuscar	Graphic & Type	silhouette-rhythm	Silhouette Rhythm	剪影律动	check
+lemo-opuscar	Line Diagrams	blueprint	Blueprint	工程蓝图|蓝图 / 工程制图	check
+lemo-opuscar	Line Diagrams	iso-infographic	Isometric Infographic	等距信息图	check
+lemo-opuscar	Line Diagrams	teardown	Exploded Teardown	产品拆解	check
+lemo-opuscar	Line Diagrams	hardcore-info	Line-Art Cutaway	线稿剖面图解	check
+lemo-opuscar	Line Diagrams	precise-mechanism	Color-Coded Mechanism	分色机械图解	check
+lemo-opuscar	Line Diagrams	instruction-manual	Instruction Manual Art	说明书插画	check
+lemo-opuscar	Line Diagrams	pen-plotter	Pen Plotter	笔式绘图仪	check
+lemo-opuscar	Line Diagrams	assembly-line-diagram	Assembly-Line Diagram	流水线图解	check
+lemo-opuscar	Cartoons	rubber-hose	1930s Rubber Hose Cartoon	1930s 橡皮管卡通	check
+lemo-opuscar	Cartoons	cel-anime-80s	80s Cel Anime	80 年代赛璐璐动画	check
+lemo-opuscar	Cartoons	scifi-toon	Sci-Fi Sitcom Toon	科幻情景喜剧卡通	check
+lemo-opuscar	Cartoons	midcentury-toon	Mid-century Cartoon	50s 扁平卡通	check
+lemo-opuscar	Cartoons	comic-history	Comic History Cartoon	搞笑历史卡通	image-tool
+lemo-opuscar	Cartoons	manga-panels	Manga Panels	黑白漫画分格	image-tool
+lemo-opuscar	Games	pixel-rpg	16-bit Pixel RPG	16-bit 像素 RPG	check
+lemo-opuscar	Games	hd-2d	2.5D Pixel Art	2.5D 像素|HD-2D	check
+lemo-opuscar	Games	microgame	Microgame Frenzy	微游戏快闪	check
+lemo-opuscar	Games	game-show	Rhythm Game Show	节奏综艺|Game Show Flat|综艺节奏扁平	check
+lemo-opuscar	Film & Tape	ascii-crt	CRT ASCII Terminal	CRT 字符终端|ASCII / CRT Terminal|ASCII / CRT 终端	check
+lemo-opuscar	Film & Tape	silent-film	1920s Silent Film	1920s 默片	check
+lemo-opuscar	Film & Tape	backrooms	Liminal Found Footage	后室录像带|后室 / 新怪谈	check
+lemo-opuscar	Film & Tape	scratch-film	Scratch Film	胶片直刻	check
+lemo-opuscar	Film & Tape	double-exposure	Double Exposure	双重曝光	check
+lemo-opuscar	Screens & Interfaces	dark-keynote	Dark Tech Keynote	暗色科技发布	check
+lemo-opuscar	Screens & Interfaces	living-screencast	Mascot Screencast	像素小人录屏|Living Screencast|活体实机录屏	check
+lemo-opuscar	Screens & Interfaces	hologram-hud	Sci-fi Hologram HUD	科幻全息界面	check
+lemo-opuscar	Screens & Interfaces	desktop-flythrough	Tabletop App Flythrough	桌面卡片穿梭|Desktop Flythrough|桌面穿梭	check
+lemo-opuscar	Screens & Interfaces	spreadsheet	Spreadsheet Film	表格动画	check
+lemo-opuscar	Screens & Interfaces	one-bit-dither	1-bit Dither	1-bit 点阵	check
+lemo-opuscar	Light & Lines	circuit-board	Circuit Board	电路板	check
+lemo-opuscar	Light & Lines	firefly-pointillism	Firefly Pointillism	萤火光点	check
+lemo-opuscar	Light & Lines	flow-field	Flow-field Wind Lines	流场风线	check
+lemo-opuscar	Light & Lines	oscilloscope-math	Oscilloscope Math	示波器数学	check
+lemo-opuscar	Light & Lines	neon-tubes	Neon Tubes	霓虹灯管	check
+lemo-opuscar	3D & Miniature	brick-toy	Brick Toy	积木玩具	check
+lemo-opuscar	3D & Miniature	paper-popup	Paper Pop-up Book	纸片立体书	check
+lemo-opuscar	3D & Miniature	tilt-shift	Tilt-Shift Miniature	移轴微缩	check
+lemo-opuscar	3D & Miniature	lowpoly-island	Low-poly Isometric Island	低多边形等距	check
+lemo-opuscar	3D & Miniature	glass-product	Glass Product Render	玻璃质感产品	check
+lemo-opuscar	3D & Miniature	memphis-diorama	Memphis Diorama	孟菲斯微缩景观	check
+lemo-opuscar	3D & Miniature	isometric-picture-book	Isometric People Scene	等距小人场景|Isometric Picture Book|等距绘本	check
+lemo-opuscar	3D & Miniature	crayon-world	Crayon World 3D	蜡笔立体世界	check
+lemo-opuscar	Instruments & Evidence	satellite-briefing	Satellite Briefing	卫星简报	check
+lemo-opuscar	Instruments & Evidence	briefing-board	Engineering Briefing Board	工程简报板	check
+lemo-opuscar	Instruments & Evidence	lidar-survey	LiDAR Survey	点云测绘	check
+lemo-opuscar	Instruments & Evidence	microscope	Under the Microscope	显微镜下|Microscope Story|显微叙事	check
+lemo-opuscar	Instruments & Evidence	archive-lighttable	Archive Light Table	档案看片台|档案灯台	check
+lemo-opuscar	Instruments & Evidence	security-xray	Security X-ray	安检 X 光	check
+lemo-opuscar	Instruments & Evidence	dark-documentary	Radar Sweep Documentary	雷达扫描纪录片	check
+lemo-opuscar	Instruments & Evidence	thermal-camera	Thermal Camera	热成像	check
+lemo-opuscar	Data & Maps	dataviz	Data Storytelling	数据叙事	check
+lemo-opuscar	Data & Maps	white-model	Projection-Mapped Model	白模投影|Projection on White Model	check
+lemo-opuscar	Data & Maps	data-physical	Data Physicalization	数据实物化	check
+lemo-opuscar	Data & Maps	transit-map	Transit Map	地铁线路图	check
+lemo-opuscar	Data & Maps	map-explainer	3D Map Explainer	立体地图解说	check
+lemo-opuscar	Data & Maps	pip-simulation	Blob Simulation	小人模拟实验	check
+explainer-video	Product & App Showcases	macbook-3d-showcase	Titanium Laptop Reveal		check
+explainer-video	Product & App Showcases	saas-spatial-tour	Spatial Glass Walkthrough		check
+explainer-video	Product & App Showcases	iphone-spatial-reel	Mobile Studio Reel		check
+explainer-video	Product & App Showcases	spatial-command-k	Command-K Spotlight		check
+explainer-video	Product & App Showcases	github-3d-skyline	Commit Skyline		check
+explainer-video	Product & App Showcases	bento-keynote	Keynote Bento Grid		check
+explainer-video	Product & App Showcases	product-hunt-teaser	Launch Day Reel		check
+explainer-video	Product & App Showcases	before-after-ux-slider	Before & After Split Wipe		check
+explainer-video	Product & App Showcases	pricing-tier-magnet	SaaS Pricing & Pro-Tier Spotlight		check
+explainer-video	Product & App Showcases	founder-mrr-milestone	Founder Revenue Milestone		check
+explainer-video	Viral Shorts & Countdowns	kinetic-stomp-drums	Percussion Type Stomp		check
+explainer-video	Viral Shorts & Countdowns	social-thread-viral	Thread & Chat Breakdown		check
+explainer-video	Viral Shorts & Countdowns	year-wrapped-recap	Annual Wrapped Reel		check
+explainer-video	Viral Shorts & Countdowns	satire-punch-explainer	Satire Punch Explainer		check
+explainer-video	Viral Shorts & Countdowns	quiz-countdown-hook	5-Second Brain-Teaser Quiz Reel		check
+explainer-video	Viral Shorts & Countdowns	receipt-expose-scroll	Itemized Cost Receipt Unroll		check
+explainer-video	Viral Shorts & Countdowns	day30-challenge-tracker	30-Day Experiment Scoreboard		check
+explainer-video	Viral Shorts & Countdowns	quote-highlighter-reel	Editorial Book Quote Highlighter		check
+explainer-video	Viral Shorts & Countdowns	viral-retention-hook	3-Second Pattern-Interrupt Hook		check
+explainer-video	Viral Shorts & Countdowns	casually-minimal-doodle	Deadpan Minimalist Stick Doodle		check
+explainer-video	Viral Shorts & Countdowns	infographics-flat-motion	Bold Flat Motion Infographic		check
+explainer-video	AI Workflows & Tech Reviews	agent-swarm-orch	Multi-Agent Topology		check
+explainer-video	AI Workflows & Tech Reviews	cinema-code-diff	Code Diff & Flamegraph		check
+explainer-video	AI Workflows & Tech Reviews	cli-terminal-launch	Frosted CLI Walkthrough		check
+explainer-video	AI Workflows & Tech Reviews	llm-transformer-3d	3D Neural & Math Matrix		check
+explainer-video	AI Workflows & Tech Reviews	system-arch-iso	Isometric Cloud Diagram		check
+explainer-video	AI Workflows & Tech Reviews	algorithm-manim-canvas	Animated Algorithm Visualizer		check
+explainer-video	AI Workflows & Tech Reviews	intuitive-3d-physics	Intuitive 3D Physics		check
+explainer-video	AI Workflows & Tech Reviews	kinetic-data-poster	Kinetic Data Poster		check
+explainer-video	AI Workflows & Tech Reviews	stat-chart-race	Animated Bar Chart Race		check
+explainer-video	AI Workflows & Tech Reviews	ai-risk-creature-fable	Illustrated Thought-Experiment Fable		check
+explainer-video	AI Workflows & Tech Reviews	ai-automation-pipeline	Autonomous Content & Lead Pipeline		check
+explainer-video	AI Workflows & Tech Reviews	old-vs-new-workflow	Manual vs. AI Split Comparison		check
+explainer-video	AI Workflows & Tech Reviews	prompt-to-profit-loop	Multi-Channel Content Flywheel		check
+explainer-video	AI Workflows & Tech Reviews	side-hustle-scoreboard	ROI Tier & Ranking Scoreboard		check
+explainer-video	AI Workflows & Tech Reviews	api-cost-showdown	SaaS vs. Open-Source Cost Breakdown		check
+explainer-video	AI Workflows & Tech Reviews	local-vs-cloud-stack	Cloud vs. Local AI Architecture		check
+explainer-video	AI Workflows & Tech Reviews	tool-stack-blueprint	Solo Creator Tech Stack Layers		check
+explainer-video	AI Workflows & Tech Reviews	branch-hardware-3d	3D Microchip & Silicon Cutaway		check
+explainer-video	Investigations, Scams & True Crime	coldfusion-empire	Dark Tech Empire Documentary		check
+explainer-video	Investigations, Scams & True Crime	vox-halftone	Editorial Halftone & Relief Map		check
+explainer-video	Investigations, Scams & True Crime	magnates-corkboard	Investigative Evidence Board		check
+explainer-video	Investigations, Scams & True Crime	split-timeline-heist	Split Timeline Heist		check
+explainer-video	Investigations, Scams & True Crime	sunnyv2-rise-fall	Creator Rise & Fall Documentary		check
+explainer-video	Investigations, Scams & True Crime	aviation-blackbox-radar	Flight Radar & Black-Box Timeline		check
+explainer-video	Investigations, Scams & True Crime	fern-3d-crime-room	3D Isometric Crime Scene		check
+explainer-video	Investigations, Scams & True Crime	ponzi-pyramid-collapse	3D Ponzi Liquidity Collapse		check
+explainer-video	Investigations, Scams & True Crime	dayone-docu-essay	Monochrome Ink & Crimson Essay		check
+explainer-video	Investigations, Scams & True Crime	aviation-design-chronicle	Cinematic 3D Aviation Cutaway		check
+explainer-video	Investigations, Scams & True Crime	kento-bento-blueprint	Paper-Cut Heist Blueprint		check
+explainer-video	Investigations, Scams & True Crime	lemmino-noir-dossier	Dark Minimalist Mystery Dossier		check
+explainer-video	Investigations, Scams & True Crime	epichistory-3d-campaign	Atmospheric 3D Historical Campaign		check
+explainer-video	Investigations, Scams & True Crime	macmave-3d-mystery	Noir 3D Night Mystery Scene		check
+explainer-video	Business, Money & Global Maps	3d-globe-network	3D Subsea & Orbital Network		check
+explainer-video	Business, Money & Global Maps	geopolitics-chokepoint	3D Geopolitical Map & Globe		check
+explainer-video	Business, Money & Global Maps	wealth-compounding	Editorial Finance & Compounding		check
+explainer-video	Business, Money & Global Maps	macro-cycle-clock	Macroeconomic Gear Train		check
+explainer-video	Business, Money & Global Maps	rich-vs-broke-cashflow	Dual-Path Cashflow Diagram		check
+explainer-video	Business, Money & Global Maps	inflation-basket-shrink	Purchasing Power & Shrinkflation		check
+explainer-video	Business, Money & Global Maps	spotlight-map-flyover	Dark Topographic Spotlight Map		check
+explainer-video	Business, Money & Global Maps	empire-territory-timelapse	Market Conquest Map Timelapse		check
+explainer-video	Business, Money & Global Maps	battle-map-tactics	Tactical Battle Maps		check
+explainer-video	Business, Money & Global Maps	billion-dark-cinema	Dark Minimalist Wealth Essay		check
+explainer-video	Business, Money & Global Maps	metro-line-growth	Metro Line Growth		check
+explainer-video	Business, Money & Global Maps	ops-room-track	Tactical Radar & Naval Unit Tracks		check
+explainer-video	Business, Money & Global Maps	military-toe-cards	Military TO&E Cards		check
+explainer-video	Business, Money & Global Maps	siege-fortress-diagram	Siege Fortress Diagram		check
+explainer-video	Business, Money & Global Maps	naval-convoy-chart	Naval Convoy Chart		check
+explainer-video	Business, Money & Global Maps	polity-year-morph	Year-by-Year Political Atlas		check
+explainer-video	Business, Money & Global Maps	empire-rank-timeline	Empire Rank Timeline		check
+explainer-video	Business, Money & Global Maps	border-microcartography	Border Microcartography		check
+explainer-video	Business, Money & Global Maps	geo-puzzle-diagram	Geography Puzzles		check
+explainer-video	Business, Money & Global Maps	nation-animated-chronicle	Nation Animated Chronicle		check
+explainer-video	Business, Money & Global Maps	rise-fall-map-essay	Bold Flat History Character & Map		check
+explainer-video	Business, Money & Global Maps	ancient-civ-mapboard	Ancient Civilization Mapboard		check
+explainer-video	Business, Money & Global Maps	token-senate-diagram	Senate Token Diagram		check
+explainer-video	Business, Money & Global Maps	flotilla-track-diagram	Flotilla Track Diagram		check
+explainer-video	Business, Money & Global Maps	finance-diorama-3d	Stylized Finance History Diorama		check
+explainer-video	Business, Money & Global Maps	polymatter-vector-econ	Pastel Vector Economics		check
+explainer-video	Business, Money & Global Maps	realdata-3d-columns	3D Monument Scale Comparison		check
+explainer-video	Business, Money & Global Maps	bazbattles-war-parchment	Parchment Heraldry Battle Map		check
+explainer-video	Business, Money & Global Maps	eastory-frontline-map	Animated Frontline War Map		check
+explainer-video	Business, Money & Global Maps	geohistory-map-chronicle	Flat Atlas & Border Timelapse		check
+explainer-video	Business, Money & Global Maps	oversimplified-history-stage	Comic Character & Map History		check
+explainer-video	How Things Work & 3D Cutaways	blackhole-glsl	Relativistic Black Hole		check
+explainer-video	How Things Work & 3D Cutaways	exploded-3d	3D Compute Node Cutaway		check
+explainer-video	How Things Work & 3D Cutaways	kurzgesagt-cosmos	Flat Vector Science Cosmos		check
+explainer-video	How Things Work & 3D Cutaways	bio-cellular-micro	Clinical Anatomy & Cellular Cutaways		check
+explainer-video	How Things Work & 3D Cutaways	wealth-scale-skyscraper	3D City-Scale Size Comparison		check
+explainer-video	How Things Work & 3D Cutaways	dopamine-brain-spike	Neural Pathway Medical Diagram		check
+explainer-video	How Things Work & 3D Cutaways	clean-vector-explainer	Clean Vector Explainer		check
+explainer-video	How Things Work & 3D Cutaways	motorsport-crash-replay	Motorsport Crash Replay		check
+explainer-video	How Things Work & 3D Cutaways	heritage-architecture-walk	Heritage Architecture Walk		check
+explainer-video	How Things Work & 3D Cutaways	amerra-medical-3d	Clinical 3D Tissue Cutaway		check
+explainer-video	How Things Work & 3D Cutaways	ancient-athens-3d	3D Classical Temple Reconstruction		check
+explainer-video	How Things Work & 3D Cutaways	astrum-space-odyssey	Deep Space Planetary Flyby		check
+explainer-video	How Things Work & 3D Cutaways	cellular-bio-3d	Bioluminescent Microscopic 3D Biology		check
+explainer-video	How Things Work & 3D Cutaways	crash-physics-3d	3D Vehicle Trajectory & Impact Physics		check
+explainer-video	How Things Work & 3D Cutaways	evolution-agent-blobs	Evolutionary Blob Agents		check
+explainer-video	How Things Work & 3D Cutaways	hoog-3d-monolith	Stylized 3D Civil Engineering		check
+explainer-video	How Things Work & 3D Cutaways	lesics-engineering-3d	3D Electromechanical Cutaway		check
+explainer-video	How Things Work & 3D Cutaways	science-scale-journeys	3D Aerospace & Cosmic Scale		check
+explainer-video	How Things Work & 3D Cutaways	pharma-moa-whiteboard	Pharmacology MOA Whiteboard		check
+explainer-video	How Things Work & 3D Cutaways	machine-cutaway-3d	3D Engineering Cutaway		check
+explainer-video	How Things Work & 3D Cutaways	engineering-force-diagram	Engineering Force Diagram		check
+explainer-video	How Things Work & 3D Cutaways	civic-infra-exploded	Civic Infrastructure Exploded		check
+explainer-video	How Things Work & 3D Cutaways	structural-load-sketch	Structural Load Sketches		check
+explainer-video	How Things Work & 3D Cutaways	industrial-flow-cutaway	Industrial Flow Cutaway		check
+explainer-video	How Things Work & 3D Cutaways	nautical-diagram-cutaway	Nautical Engineering Cutaways		check
+explainer-video	How Things Work & 3D Cutaways	anatomy-orbit-tutorial	3D Anatomy Orbit Tutorial		check
+explainer-video	How Things Work & 3D Cutaways	organ-physiology-anim	Clean Clinical Anatomy & Bloodflow		check
+explainer-video	How Things Work & 3D Cutaways	clinical-procedure-3d	Clinical Procedures & Childbirth in 3D		check
+explainer-video	How Things Work & 3D Cutaways	cosmos-ambient-odyssey	Ambient Cosmos Odyssey		check
+explainer-video	How Things Work & 3D Cutaways	speculative-ship-systems	Speculative Ship Systems		check
+explainer-video	How Things Work & 3D Cutaways	canon-ship-turntable	Cinematic Ship Turntable		check
+explainer-video	How Things Work & 3D Cutaways	globaldata-3d-scale	Dark Studio 3D Scale Arena		check
+explainer-video	How Things Work & 3D Cutaways	nasa-cosmos-sim	Scientific Orbital & Space Simulation		check
+explainer-video	Mindset, Psychology & Books	domino-chain-3d	Exponential Domino Chain		check
+explainer-video	Mindset, Psychology & Books	pareto-80-20-lever	Minimalist Productivity & Lever Diagram		check
+explainer-video	Mindset, Psychology & Books	desktop-stickman-studio	Desktop Stickman Animation		check
+explainer-video	Mindset, Psychology & Books	mindset-minimal-ink	Minimal Ink Mindset Essays		check
+explainer-video	Mindset, Psychology & Books	stick-qa-history	Stick-Figure History Q&A		check
+explainer-video	Mindset, Psychology & Books	illustrated-civilization-story	Hand-Drawn Chalkboard History		check
+explainer-video	Mindset, Psychology & Books	domain-knowledge-poster	Subject Map & Knowledge Poster		check
+explainer-video	Mindset, Psychology & Books	cgpgrey-stick-logic	Monochrome Stick-Figure Logic		check
+explainer-video	Mindset, Psychology & Books	schooloflife-vintage-collage	Vintage Paper-Collage Essay		check
+explainer-video	Cinematic Essays & Visual Craft	quantum-fluid-shader	Iridescent Wavefield		check
+explainer-video	Cinematic Essays & Visual Craft	swiss-kinetic	Swiss Grid Typography		check
+explainer-video	Cinematic Essays & Visual Craft	cyberpunk-glitch	Industrial Glitch HUD		check
+explainer-video	Cinematic Essays & Visual Craft	liquid-glass-manifesto	Liquid Glass & Serif Manifesto		check
+explainer-video	Cinematic Essays & Visual Craft	teded-editorial-cutout	Storybook Paper-Cut Animation		check
+explainer-video	Cinematic Essays & Visual Craft	sports-telestrator	3D Sports Tactical Telestrator		check
