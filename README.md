@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="RobClawX — My Claude Skills: reusable workflows, human control" width="100%">
+  <img src="assets/banner.png" alt="RobClawX — My Claude Skills. Ten skills with magnum-opus highlighted. Reusable workflows. Human control." width="100%">
 </p>
 
 # My Claude Skills
