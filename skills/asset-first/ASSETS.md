@@ -1,6 +1,6 @@
 # Asset registry — v1.0.0
 
-Canonical source: this file on the repository's default branch. Updated 2026-12-18.
+Canonical source: this file on the repository's default branch. Updated 2026-12-21.
 A discovery registry, not a blanket grant of rights. Consult only relevant categories.
 
 ## Design inspiration (reference only)
@@ -28,6 +28,23 @@ A discovery registry, not a blanket grant of rights. Consult only relevant categ
 | --- | --- | --- | --- |
 | Illuminated Initial Letters & Ancient and Modern Alphabets | https://archive.org/details/illuminatediniti00unse | Ornamental initials and historic lettering | Verify edition and scan rights; not a font file |
 | The Book of Ornamental Alphabets (F. Delamotte) | https://archive.org/details/bookofornamental00dela | Historic lettering, decorative typography, monograms | Verify edition and scan rights; not a font file |
+
+## Writing and storytelling
+
+| Resource | URL | Best use | Rights and privacy |
+| --- | --- | --- | --- |
+| 750 Words | https://750words.com/ | Build a daily freewriting habit | Use your own text |
+| Vocabulary.com | https://www.vocabulary.com/ | Practise unfamiliar words with quizzes | Keep exercises on site |
+| OneLook | https://onelook.com/ | Describe a concept to find the word for it | Check the source dictionary before quoting |
+| Words To Use | https://www.words-to-use.com/ | Browse vocabulary by subject for more precise descriptions | Avoid copying whole lists |
+| I Write Like | https://iwl.me/ | Compare a sample with authors for fun | Use a non-sensitive sample you own |
+| Novellla | https://novellla.web.app/ | Draft scenes in a browser writing space | Check terms before reusing templates |
+| Hemingway Editor | https://hemingwayapp.com/ | Spot dense sentences when editing scripts or copy | Keep confidential drafts offline |
+| Writers Write | https://www.writerswrite.com/ | Find writing prompts and advice on craft | Check permissions before reproducing prompts |
+| WordHippo | https://www.wordhippo.com/ | Find synonyms, antonyms and rhymes for dialogue or lyrics | Use as a reference only |
+| Nieman Storyboard | https://niemanstoryboard.org/ | Study how journalists build scenes and structure true stories | Link to original reporting and credit authors |
+
+Source list supplied on 2026-12-21 in “10 Useful Websites to Improve Your Writing”.
 
 ## Provenance and maintenance
 
