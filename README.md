@@ -1,7 +1,7 @@
 <!-- banner:start -->
 
 <p align="center">
-  <img src="assets/banner.png" alt="RobClawX — My Claude Skills. 10 skills. Latest addition — magnum-opus." width="100%">
+  <img src="assets/banner.png" alt="RobClawX — My Claude Skills. 11 skills. Latest addition — awere-notes." width="100%">
 </p>
 
 <!-- banner:end -->
@@ -18,6 +18,7 @@ A growing collection of reusable AI agent workflows by **RobClawX**. Each skill 
 
 | Skill | Category | What it does |
 | --- | --- | --- |
+| [awere-notes](skills/awere-notes/) | Content &amp; editorial | Turns text, voice memos, photos and links into Essays, Field Notes or Marginalia. Review the draft before scheduling publication in English, French and Dutch. |
 | [magnum-opus](skills/magnum-opus/) | Creative direction &amp; testing | Universal Edition v1.2.0. Choose a creative direction, check available tools and test the result across ChatGPT, Claude, Kimi and Hermes. Includes 231 indexed styles. |
 | [asset-first](skills/asset-first/) | Creative asset discovery | Consults a shared asset registry, benchmarks original design, checks reuse rights and records evidence before relevant builds. |
 | [ambition](skills/ambition/) | Project planning &amp; QA | Challenges a project brief, recommends one useful improvement and explains how to check it. |
@@ -53,6 +54,19 @@ Start Claude Code (or restart an existing session if needed) and enter:
 For the media skill, copy `my-claude-skills/skills/yt-dlp-downloader` instead and follow its own instructions and dependency requirements.
 
 For a project-only installation, copy the chosen folder into `.claude/skills/` in your project. On Windows PowerShell, use `New-Item -ItemType Directory -Force "$HOME/.claude/skills"` and `Copy-Item -Recurse my-claude-skills/skills/weekly-x-posts "$HOME/.claude/skills/"`.
+
+## Awere Notes v1.0.0
+
+[Download the complete skill ZIP](https://raw.githubusercontent.com/robert-awere/my-claude-skills/main/releases/awere-notes-1.0.0.zip) · [Setup and examples](docs/awere-notes.md) · [Read the skill](skills/awere-notes/SKILL.md)
+
+Bring a voice memo, screenshot, link or half-finished thought to [The Tyne Room](https://www.robertawere.com/#notes). Awere Notes chooses an Essay, Field Note or Marginalia and suggests a publication date. You can also choose the format yourself.
+
+```text
+/awere-notes Turn this photo and my voice memo into a Field Note.
+Keep my last sentence exactly as I said it. Draft only.
+```
+
+You review the draft before anything is scheduled. Approved pieces follow the English, French and Dutch publishing workflow. Media, scheduling and site access depend on the tools you connect.
 
 ## Magnum Opus v1.2.0 · Universal Edition
 
@@ -207,6 +221,7 @@ my-claude-skills/
 ├── skills/
 │   ├── ambition/
 │   ├── asset-first/
+│   ├── awere-notes/
 │   ├── cinematic-website/
 │   ├── claude-obsidian-second-brain/
 │   ├── hermes-obsidian-second-brain/

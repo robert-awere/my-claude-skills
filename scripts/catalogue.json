@@ -39,5 +39,10 @@
     "category": "Creative direction & testing",
     "edition": "v1.2 Universal Edition",
     "summary": "Universal Edition v1.2.0. Choose a creative direction, check available tools and test the result across ChatGPT, Claude, Kimi and Hermes. Includes 231 indexed styles."
+  },
+  "awere-notes": {
+    "category": "Content & editorial",
+    "edition": "v1.0.0",
+    "summary": "Turns text, voice memos, photos and links into Essays, Field Notes or Marginalia. Review the draft before scheduling publication in English, French and Dutch."
   }
 }

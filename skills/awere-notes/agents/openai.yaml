@@ -1,0 +1,14 @@
+interface:
+  display_name: Awere Notes
+  short_description: Draft, review and schedule writing for The Tyne Room
+  default_prompt: Use $awere-notes to turn this into an Essay, Field Note or Marginalia
+    entry for my review and suggest a publication date.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

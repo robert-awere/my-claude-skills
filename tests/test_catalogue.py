@@ -3,6 +3,7 @@ import importlib.util
 import shutil
 import tempfile
 import unittest
+import zipfile
 from pathlib import Path
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "update_catalogue.py"
@@ -95,6 +96,28 @@ class CatalogueTests(unittest.TestCase):
         (self.root / "skills/fake/SKILL.md").symlink_to(self.md)
         with self.assertRaises(ValueError):
             app.sync(self.root)
+
+
+class AwereNotesReleaseTests(unittest.TestCase):
+    def test_download_matches_source(self):
+        root = SCRIPT.parents[1]
+        source = root / "skills/awere-notes"
+        if not source.exists():
+            self.skipTest("Awere Notes is no longer listed")
+        archive = "releases/awere-notes-1.0.0.zip"
+        url = "https://raw.githubusercontent.com/robert-awere/my-claude-skills/main/" + archive
+        for doc in ("README.md", "docs/awere-notes.md"):
+            self.assertIn(f"]({url})", (root / doc).read_text(encoding="utf-8"))
+        members = ("SKILL.md", "references/publishing.md", "agents/openai.yaml", "assets/icon.svg")
+        with zipfile.ZipFile(root / archive) as package:
+            self.assertCountEqual(package.namelist(), ["awere-notes/" + f for f in members])
+            for name in members:
+                with self.subTest(file=name):
+                    data = package.read("awere-notes/" + name)
+                    self.assertTrue(data)
+                    self.assertEqual(data, (source / name).read_bytes())
+            self.assertTrue(package.read("awere-notes/SKILL.md").startswith(
+                b"---\nname: awere-notes\n"))
 
 
 if __name__ == "__main__":
