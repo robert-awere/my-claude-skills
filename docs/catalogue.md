@@ -25,6 +25,8 @@ metadata:
 
 [Existing editorial labels](../scripts/catalogue.json) preserve the original ten descriptions. The optional fields take precedence. New folders need no entry in that file. Missing labels fall back to General and the description or folder title. Skill instructions are never executed by the generator.
 
+The optional `edition` label in `scripts/catalogue.json` appears beside a skill on the banner when the combined label fits within 43 characters. Update the label when that skill ships a new edition.
+
 ## Checks and recovery
 
 Open [GitHub Actions](https://github.com/robert-awere/my-claude-skills/actions/workflows/skill-catalogue.yml) to inspect a run or choose **Run workflow** on `main`. The job checks temporary examples before publishing. It regenerates from the newest main if another push races it and never force-pushes. Actions must be enabled and the job needs permission to write the two files on main.

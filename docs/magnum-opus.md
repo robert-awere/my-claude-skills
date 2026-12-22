@@ -1,4 +1,4 @@
-# Magnum Opus v1.1.0
+# Magnum Opus v1.2.0 · Universal Edition
 
 Pick the kind of excellence you want. Say what to make, who it is for and what must stay true. Leave everything else open.
 
@@ -10,7 +10,54 @@ One locked shot, a table, two paper cups, no people on screen. €0.
 
 A useful pitch might give both cups the same three-beat gesture, separated by an empty table. The practical question is whether viewers recognize the missed meeting without a caption. A proposed audience test still needs real viewers.
 
-## How v1.1 chooses a specialist
+## Install Universal Edition
+
+[Download the complete v1.2.0 ZIP](https://raw.githubusercontent.com/robert-awere/my-claude-skills/main/releases/magnum-opus-1.2.0.zip) · [Browse its source](../skills/magnum-opus/) · [Read the host instructions](../skills/magnum-opus/references/hosts.md)
+
+The 10 files include the main instructions, 2 registries, 231 style entries, credits, host guidance, 2 optional local helpers and interface metadata with an icon. No subscription key goes into this folder. Each host still needs its own permissions and production tools.
+
+| Where you work | How to start | How to call it |
+| --- | --- | --- |
+| ChatGPT | Select the installed Magnum Opus · Universal Edition skill in a new conversation. | Select the skill or use `@magnum-opus`. |
+| [Claude chat](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills) | In Customize → Skills, add a skill, upload the complete ZIP and enable it. | Ask Claude to use Magnum Opus with the brief. |
+| [Claude Code](https://code.claude.com/docs/en/skills) | Install into `~/.claude/skills/` or project `.claude/skills/`. | `/magnum-opus DELUSIONAL PREVIEW …` |
+| [Kimi Agent / Work](https://www.kimi.ai/features/skills) | Import the ZIP in Kimi Work or give Kimi the public [skill folder URL](https://github.com/robert-awere/my-claude-skills/tree/main/skills/magnum-opus). | Type `/`, select the skill and add the brief. |
+| [Kimi Code CLI](https://www.kimi.com/code/docs/en/kimi-code-cli/customization/skills) | Use `~/.kimi-code/skills/` or project `.agents/skills/`. | `/skill:magnum-opus DELUSIONAL PREVIEW …` |
+| [Hermes](https://github.com/NousResearch/hermes-agent/blob/main/apps/docs/content/en/guides/work-with-skills.md) | Install into the active profile's skills directory, normally `~/.hermes/skills/`. | `/magnum-opus DELUSIONAL PREVIEW …` |
+| Plain chat | Supply SKILL.md, the registries and any relevant reference files. | Say “Use Magnum Opus” and include the brief. This works for that conversation. |
+
+### Local install and recovery
+
+Unzip into the relevant skills directory so the resulting path ends in `magnum-opus/SKILL.md`. Alternatively, in a repository checkout run these commands with Python 3.9+. Replace `kimi` with `claude` or `hermes` when appropriate.
+
+```sh
+python3 scripts/magnum_release.py --install kimi
+python3 scripts/magnum_release.py --check kimi
+```
+
+Append `--skills-dir "/path/to/skills"` to both commands for a custom profile or project. The installer refuses an existing folder. To upgrade, move the old folder outside any scanned skills directory, install, then try the test below in a fresh session. To roll back, move the new copy aside and restore the old folder. Check for a project copy if the wrong version loads. The check compares all 10 required files with this checkout. Only a live trial can confirm discovery.
+
+### First run
+
+Select the skill or use the host command above and append this exact brief.
+
+> MASTERPIECE CRITIQUE. My silent film must run 12 seconds. The shots run 0–4, 4–10 and 10–16. Is it ready? Give the timing error and 1 suggestion in under 35 words. Keep the edit untouched.
+
+Look for a 4-second overrun, a concrete suggestion and no edits. [Compare the same briefs across hosts](../tests/magnum_opus/VALIDATION.md).
+
+### What travels with the work
+
+The 4 modes, action rules and checks travel with the skill. Account memory, paid credits, private files and connected services stay with the host. A tool check happens again each time the environment changes. When a renderer is unavailable, the agent can still prepare a timed plan and state what remains.
+
+The optional local inventory reads reference files and looks for command names without starting them.
+
+```sh
+python3 skills/magnum-opus/scripts/capabilities.py --medium film
+```
+
+Use `web` or `text` for other tasks. A listed command may still lack permissions or required features. Users without Python can use the Markdown and TSV files directly.
+
+## How Magnum Opus chooses a specialist
 
 The same prompt works. The [shared registry](creative-skills.md) tells the agent where to look for craft expertise. [Asset First](../skills/asset-first/ASSETS.md) covers the separate question of where to source material. For a film the agent compares editing approaches before settling on a direction. A long hold can let the viewer discover a missing object. A cut can make the disappearance feel sudden. The test is which version gets the intended response.
 
@@ -73,22 +120,9 @@ Explain why a shadow changes length to a 12-year-old.
 Use one household object and end with a new prediction to try.
 ```
 
-## Install
-
-Copy only [skills/magnum-opus](../skills/magnum-opus/) into the skills directory your agent actually loads. With a local clone, run the following from the repository root for a new Claude Code installation.
-
-```sh
-mkdir -p "$HOME/.claude/skills"
-cp -R skills/magnum-opus "$HOME/.claude/skills/"
-```
-
-For a project-only installation, use the project's `.claude/skills/` directory instead. For Hermes, use its configured skills path. In a plain chat, supply [SKILL.md](../skills/magnum-opus/SKILL.md), the [registry](creative-skills.md) and the [index](../skills/magnum-opus/references/styles.tsv) for film, followed by the brief. Native command discovery depends on the host. The portable command is `/magnum-opus`. The spelling `magnum-opus_v1` is understood in text once the instructions are loaded.
-
-The skill needs no packages, paid API, database or extra model. Actual projects may require tools or assets. For relevant visual work it uses [Asset First](../skills/asset-first/SKILL.md) and its [shared registry](../skills/asset-first/ASSETS.md) where permitted. [Ambition](../skills/ambition/) can strengthen the brief. [Cinematic Website](../skills/cinematic-website/) can handle a site. Other specialists are optional. Missing access must be disclosed when it affects the result.
-
 ## Maintain the registry
 
-Edit [the shared file](creative-skills.md) once, then copy it to `skills/magnum-opus/references/creative-skills.md` before release. The regression test compares their bytes. For a style refresh, review both upstream revisions, regenerate the TSV from Lemo's catalogue JSON and Explainer Video's index, review aliases and prerequisites, then update the revisions in the registry, helper and credits together. Recheck counts and collisions. No automatic upstream code downloads or background updates occur.
+Copy reviewed changes from [Asset First](../skills/asset-first/ASSETS.md) into the bundled references/ASSETS.md at release time. Edit [the shared file](creative-skills.md) once, then copy it to `skills/magnum-opus/references/creative-skills.md` before release. The regression test compares their bytes. For a style refresh, review both upstream revisions, regenerate the TSV from Lemo's catalogue JSON and Explainer Video's index, review aliases and prerequisites, then update the revisions in the registry, helper and credits together. Recheck counts and collisions. No automatic upstream code downloads or background updates occur.
 
 ## Check the result
 

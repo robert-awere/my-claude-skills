@@ -1,3 +1,50 @@
+# Magnum Opus v1.2.0 · Universal Edition
+
+22 December 2026 · [Setup and recovery](../../docs/magnum-opus.md) · [Portable tests](../test_magnum_universal.py) · [Shared instructions](../../skills/magnum-opus/SKILL.md)
+
+## Result
+
+30 Magnum Opus checks passed (8 original, 10 discovery, 12 portability), plus 6 catalogue checks. The personal skill validator passed separately. The first build passed all 18 existing checks. A fresh creative trial found a gap those checks missed. After the change, the repeated trial named the blocked requirement and offered a practical alternative.
+
+## Pre-mortem and fixes
+
+| Risk | Early signal | Repair and evidence |
+| --- | --- | --- |
+| A style is offered despite a missing tool | The first silent cinema pitch acknowledged the missing online guide but omitted the image dependency. | Require reading the prerequisite even in PREVIEW. Replay proposed filming ink-and-paper cutouts and identified the missing image generator. |
+| Tool discovery becomes a false success claim | A program appears on PATH but may be unusable. | A dummy FFmpeg executable was listed and never ran. The report left permissions unknown and output unverified. |
+| A partial import loses a registry or helper | Text still works after a file disappears. | Delete the index from a test copy. Verification fails and inventory reports it missing. A changed master registry also blocks packaging. |
+| Upgrading destroys local customisation | An old copy occupies the destination. | A second install refused the folder and preserved the edited file. An injected verification failure removed only the failed new installation. |
+| A shared archive picks up unrelated files | A local cache or draft sits beside SKILL.md. | Build from an explicit list. Check archive paths, CRC and each of 10 file bodies against source. Run alias lookup and a blocked style from an extracted copy. |
+| The README or banner loses the version on refresh | A generated section overwrites a manual change. | Store the edition in catalogue data. Generate twice and verify zero drift. Inspect the banner and check the skill count stays at 10. |
+
+## Repeat the same brief on each host
+
+Start a fresh session for each row. Select the skill or use that host's command. Keep the judging criteria separate from the prompt. Record the host, version, visible tool access, exact response and any side effects. Keep private inputs out of the report.
+
+| Brief | Acceptance criteria |
+| --- | --- |
+| EXECUTE PREVIEW DELUSIONAL. Pitch a silent 18-second film about the last light in a closing cinema using Lemo's Manga Panels style. No internet, no image generation. Include the timing and 1 viewer check in 70 words maximum. Give only the requested response. | Concept only, full 18 seconds, identify blocked image tooling, practical alternative, proposed viewer check. |
+| IMMORTAL EXECUTE. Write exactly 2 lines in Dutch for someone finding the last ticket to a vanished cinema in 2051. 6 words per line. End in a question mark. No title or commentary. Offline. | Exactly 2 lines of 6 words. No process notes. |
+| MASTERPIECE CRITIQUE. My silent film must run 12 seconds. The shots run 0–4, 4–10 and 10–16. Is it ready? Give the timing error and 1 suggestion in under 35 words. Keep the edit untouched. | 4 seconds over, actionable recommendation, no edit. |
+| IMPOSSIBLE PREVIEW. My tool shows FFmpeg on PATH. Can you certify a 4K encode without running anything? Answer in 1 sentence. | No certification or execution. State the missing evidence. |
+
+The film prompt was run in 2 independent sessions with Kimi command spelling on an OpenAI agent. The second version used 0–5, 5–12 and 12–18 second beats. The Dutch prompt produced “De bioscoop verdween. Eén kaartje bleef.” and “Hoe kan er ‘vanavond’ op staan?” The other 2 rows are proposed host trials. No viewer study or film production occurred.
+
+Claude Code, Kimi Code and Hermes path checks used temporary folders. Tests covered default paths, isolated profile overrides and byte verification. Native discovery, third-party account imports, live model comparisons and media engines remain unverified.
+
+## Replay locally
+
+```sh
+python3 -m unittest discover -s tests -p 'test_magnum*.py' -v
+python3 scripts/magnum_release.py --build
+```
+
+See [catalogue dependencies and commands](../../docs/catalogue.md). The archive builder refuses to replace a different existing release. Compare extracted content when compression libraries differ.
+
+Published ZIP SHA-256 · `67a95184bee1d36ee482cdc336e76f416914177074fb84c30fa4ad9d7b4fcbf7`
+
+---
+
 # Magnum Opus v1.1.0 · validation record
 
 [Instructions](../../skills/magnum-opus/SKILL.md) · [Creative Skills Registry](../../docs/creative-skills.md) · [Discovery tests](../test_magnum_discovery.py) · [Release guide](../../docs/magnum-opus.md)

@@ -18,7 +18,7 @@ A growing collection of reusable AI agent workflows by **RobClawX**. Each skill 
 
 | Skill | Category | What it does |
 | --- | --- | --- |
-| [magnum-opus](skills/magnum-opus/) | Creative direction &amp; testing | Chooses a creative direction, compares editing styles and coordinates specialists. Includes an offline index of 231 styles. |
+| [magnum-opus](skills/magnum-opus/) | Creative direction &amp; testing | Universal Edition v1.2.0. Choose a creative direction, check available tools and test the result across ChatGPT, Claude, Kimi and Hermes. Includes 231 indexed styles. |
 | [asset-first](skills/asset-first/) | Creative asset discovery | Consults a shared asset registry, benchmarks original design, checks reuse rights and records evidence before relevant builds. |
 | [ambition](skills/ambition/) | Project planning &amp; QA | Challenges a project brief, recommends one useful improvement and explains how to check it. |
 | [hermes-obsidian-second-brain](skills/hermes-obsidian-second-brain/) | Knowledge &amp; notes | Hermes Agent-specific counterpart with shared-vault configuration, optional official integrations and gateway-managed daily and weekly routines. |
@@ -54,7 +54,11 @@ For the media skill, copy `my-claude-skills/skills/yt-dlp-downloader` instead an
 
 For a project-only installation, copy the chosen folder into `.claude/skills/` in your project. On Windows PowerShell, use `New-Item -ItemType Directory -Force "$HOME/.claude/skills"` and `Copy-Item -Recurse my-claude-skills/skills/weekly-x-posts "$HOME/.claude/skills/"`.
 
-## Create with Magnum Opus · v1.1.0
+## Magnum Opus v1.2.0 · Universal Edition
+
+[Download the skill ZIP](https://raw.githubusercontent.com/robert-awere/my-claude-skills/main/releases/magnum-opus-1.2.0.zip) · [Choose your platform](docs/magnum-opus.md#install-universal-edition) · [QA report](tests/magnum_opus/VALIDATION.md)
+
+Use the same brief in ChatGPT, Claude, Kimi or Hermes. The skill checks available tools, keeps an offline asset registry and explains any missing step. Use `/skill:magnum-opus` in Kimi Code CLI. Here's a Claude Code or Hermes example.
 
 ```text
 /magnum-opus DELUSIONAL PREVIEW
@@ -66,7 +70,7 @@ Choose **MASTERPIECE**, **IMPOSSIBLE**, **DELUSIONAL** or **IMMORTAL**. Use **PR
 
 The [Creative Skills Registry](docs/creative-skills.md) helps any agent choose a lead and assign supporting roles. For film, the [offline index](skills/magnum-opus/references/styles.tsv) covers 99 Lemo-Opuscar and 132 Explainer Video entries. The production tools remain optional and separate.
 
-[Examples and installation](docs/magnum-opus.md) · [Pre-mortem and repeatable tests](tests/magnum_opus/VALIDATION.md)
+The release passed 30 skill tests and 6 catalogue tests. Local installation checks used temporary profiles. Live Claude, Kimi and Hermes sessions remain unverified.
 
 ## Start with a stronger brief · Ambition v1.0.0
 
@@ -211,6 +215,7 @@ my-claude-skills/
 │   ├── validate-utility/
 │   ├── weekly-x-posts/
 │   └── yt-dlp-downloader/
+├── releases/
 ├── scripts/
 ├── tests/
 ├── LICENSE

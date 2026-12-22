@@ -85,7 +85,7 @@ def readme(doc, skills):
             "├── assets/banner.png", "├── docs/", "├── skills/"]
     for i, name in enumerate(sorted(names), 1):
         tree.append("│   " + ("└" if i == len(names) else "├") + f"── {name}/")
-    tree += ["├── scripts/", "├── tests/", "├── LICENSE", "└── README.md", "~~~"]
+    tree += ["├── releases/", "├── scripts/", "├── tests/", "├── LICENSE", "└── README.md", "~~~"]
     regions = {"banner": banner, "catalogue": "\n".join(rows), "layout": "\n".join(tree)}
     spans = sorted(((*section(doc, key), value) for key, value in regions.items()), reverse=True)
     boundary = len(doc)
@@ -104,12 +104,15 @@ def diagram(names):
     pitch = min(66, 474 / max(1, len(visible)))
     size = min(38, int(pitch * .78))
     rows = []
+    labels = json.loads((ASSETS / "catalogue.json").read_text(encoding="utf-8"))
     for i, name in enumerate(visible):
         number = count - len(visible) + i + 1
         color = "#ff9d39" if number == count else "#f5f8fc"
         weight = "bold" if number == count else "normal"
         # Fit even a 64-character name by flowing it across two lines.
-        lines = [name] if len(name) <= 43 else textwrap.wrap(name, 34, break_on_hyphens=False)
+        edition = labels.get(name, {}).get("edition", "")
+        label = f"{name}  {edition}" if edition and len(name) + len(edition) <= 41 else name
+        lines = [label] if len(label) <= 43 else textwrap.wrap(label, 34, break_on_hyphens=False)
         font = min(size, int(1330 / max(map(len, lines))), int(pitch * .45) if len(lines) > 1 else size)
         y = 371 + (i - (len(visible) - 1) / 2) * pitch
         if i:

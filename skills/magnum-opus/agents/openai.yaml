@@ -1,4 +1,9 @@
 interface:
-  display_name: "Magnum Opus"
-  short_description: "Create ambitious work and test what makes it stand out"
-  default_prompt: "Use $magnum-opus DELUSIONAL to design a three-minute lesson about scale with one unforgettable demonstration."
+  display_name: "Magnum Opus · Universal Edition"
+  short_description: "Choose a creative direction and test it across tools"
+  default_prompt: "Use $magnum-opus DELUSIONAL PREVIEW to pitch a silent 15-second film about a missed connection."
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  products: [chatgpt, codex, api, atlas]
+  allow_implicit_invocation: true

@@ -37,6 +37,7 @@
   },
   "magnum-opus": {
     "category": "Creative direction & testing",
-    "summary": "Chooses a creative direction, compares editing styles and coordinates specialists. Includes an offline index of 231 styles."
+    "edition": "v1.2 Universal Edition",
+    "summary": "Universal Edition v1.2.0. Choose a creative direction, check available tools and test the result across ChatGPT, Claude, Kimi and Hermes. Includes 231 indexed styles."
   }
 }
