@@ -1,6 +1,6 @@
 # Asset registry — v1.0.0
 
-Canonical source: this file on the repository's default branch. Updated 2026-12-21.
+Canonical source: this file on the repository's default branch. Updated 2026-12-24.
 A discovery registry, not a blanket grant of rights. Consult only relevant categories.
 
 ## Design inspiration (reference only)
@@ -8,6 +8,12 @@ A discovery registry, not a blanket grant of rights. Consult only relevant categ
 | Resource | URL | Best use | Rights |
 | --- | --- | --- | --- |
 | Awwwards | https://www.awwwards.com/ | Award-winning web design, typography, scroll narratives, interaction, WebGL, motion and visual benchmarking | Inspiration only; check separate licences for any downloadable content; do not copy featured sites, code or artwork |
+
+## Visual effects tools
+
+| Resource | URL | Best use | Rights |
+| --- | --- | --- | --- |
+| ASCII Magic | https://www.ascii-magic.com/ | Compare ASCII, dithering, halftone and glitch effects on photos and video clips. Check whether faces and movement stay readable. | Use media you own or have permission to adapt. Check [export terms](https://www.ascii-magic.com/terms) and plan limits before production. |
 
 ## Historical images, art and footage
 
